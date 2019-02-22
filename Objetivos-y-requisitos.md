@@ -1,4 +1,3 @@
-# Caracterización y evaluación de herramientas de medición de código 
 ##  Objetivos específicos
 * Definir un conjunto de medidas para caracterizar herramientas software
 * Formalizar la definición de medidas con el formato de ISO 9126
