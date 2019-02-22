@@ -1,1 +1,1 @@
-Welcome to the DAAS_QATOOLS_ISO9126 wiki!
+Práctica de Desarrollo Avanzado de Sistemas Software del Grado de Ingeniería Informática de la Universidad de Burgos.
