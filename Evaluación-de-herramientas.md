@@ -3,7 +3,7 @@
 | Lenguaje            |        |          |              |           |
 | Integración         |        |          |              |           |
 | #Métricas de código |        |          |              |           |
-| #Carcaterísticas    |        |          |              |           |
+| #Características    |        |          |              |           |
 | #Configuración      |        |          |              |           |
 | Exportación         |        |          |              |           |
 | #Gráficos           |        |          |              |           |
