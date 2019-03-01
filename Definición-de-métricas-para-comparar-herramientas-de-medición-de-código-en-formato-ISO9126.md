@@ -2,8 +2,8 @@
 | Nombre medida      | Lenguaje de programación |
 |--------------------|--------------------------|
 | Propósito          |Saber la capacidad de la herramienta de medición de código para poder evaluar un proyecto desarrollado en cualquier lenguaje de programación                        |
-| Medición fórmula   | X = A/B                                     - A = número de lenguajes de programación aceptados en la herramienta a evaluar                                              - B = mayor número de lenguajes de programación aceptados del conjunto de todas las herramientas                         |
-| Interpretación     | 0 <= X <=1                                  - Mejor cuanto más cerca a 1                          |
+| Medición fórmula   | X = A/B  - A = número de lenguajes de programación aceptados en la herramienta a evaluar                                              - B = mayor número de lenguajes de programación aceptados del conjunto de todas las herramientas                         |
+| Interpretación     | 0 <= X <=1  - Mejor cuanto más cerca a 1                          |
 | Tipo escala        | Absoluta                         |
 | Tipo medida        | X = count/count A = count B = count                          |
 | Fuente de medición | Tabla medición de herramientas de esta wiki                         |
@@ -12,8 +12,9 @@
 
 | Nombre medida      | Integración con repositorios de gestión de proyectos (Github, Bitbucket, GitLab) |
 |--------------------|----------------------------------------------------------------------------------|
-| Propósito          |                                                                                  |
-| Medición fórmula   |                                                                                  |
+| Propósito          | Saber la capacidad de la herramienta de medición de código para poderse integrar en cualquier repositorio de gestión de proyectos                                                                                 |
+| Medición fórmula   | X = A/B  - A = número de repositorios en los que se puede integrar la herramienta a evaluar.
+B = mayor número de repositorios aceptados del conjunto de todas las herramientas                                                                                 |
 | Interpretación     |                                                                                  |
 | Tipo escala        |                                                                                  |
 | Tipo medida        |                                                                                  |
