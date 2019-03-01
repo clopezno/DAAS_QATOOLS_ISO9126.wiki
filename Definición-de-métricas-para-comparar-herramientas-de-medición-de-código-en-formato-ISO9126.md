@@ -1,7 +1,7 @@
 
 | Nombre medida      | Lenguaje de programación |
 |--------------------|--------------------------|
-| Propósito          |                          |
+| Propósito          |Saber la capacidad de la herramienta de medición de código para poder evaluar un proyecto desarrollado en cualquier lenguaje de programación                        |
 | Medición fórmula   |                          |
 | Interpretación     |                          |
 | Tipo escala        |                          |
