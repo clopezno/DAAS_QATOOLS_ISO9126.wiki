@@ -6,7 +6,7 @@
 | Interpretación     | 0 <= X <=1  - Mejor cuanto más cerca a 1                          |
 | Tipo escala        | Absoluta                         |
 | Tipo medida        | X = count/count A = count B = count                          |
-| Fuente de medición | Tabla medición de herramientas de esta wiki                         |
+| Fuente de medición | Tabla medición de herramientas de esta wiki (lenguajes)                        |
 
 
 
@@ -17,12 +17,12 @@
 | Interpretación     | 0 <= X <=1  - Mejor cuanto más cerca a 1                          |
 | Tipo escala        | Absoluta                         |
 | Tipo medida        | X = count/count A = count B = count                          |
-| Fuente de medición | Tabla medición de herramientas de esta wiki                         |
+| Fuente de medición | Tabla medición de herramientas de esta wiki (integración)                        |
 
 
 | Nombre medida      | Servicio cloud  |
 |--------------------|-----------------|
-| Propósito          |                 |
+| Propósito          |Saber la capacidad de la herramienta de medición de código para poder ser utilizada independientemente o si solo acepta el ser utilizada en desde servicio cloud |
 | Medición fórmula   |                 |
 | Interpretación     |                 |
 | Tipo escala        |                 |
@@ -72,9 +72,9 @@
 
 | Nombre medida      | Número indicadores gráficos con los que trabaja |
 |--------------------|-------------------------------------------------|
-| Propósito          |                                                 |
-| Medición fórmula   |                                                 |
-| Interpretación     |                                                 |
-| Tipo escala        |                                                 |
-| Tipo medida        |                                                 |
-| Fuente de medición |                                                 |
+| Propósito          | Valorar la capacidad de la herramienta de medición de código de ayudarnos a interpretar los resultados por medio de gráficos                                                 |
+| Medición fórmula   | X = A/B  - A = número de gráficos diferentes que ofrece la herramienta a evaluar.  - B = mayor número de gráficos del conjunto de todas las herramientas                                                                                 |
+| Interpretación     | 0 <= X <=1  - Mejor cuanto más cerca a 1                          |
+| Tipo escala        | Absoluta                         |
+| Tipo medida        | X = count/count A = count B = count                          |
+| Fuente de medición | Tabla medición de herramientas de esta wiki (gráficos)                        |
