@@ -2,9 +2,9 @@
 |---------------------|--------|----------|--------------|-----------|
 | Lenguaje            |     29 |          |              |           |
 | Integración         |      7 |          |              |           |
-| #Métricas de código |on cloud|          |              |           |
+| #Métricas de código |      3 |          |              |           |
 | #Características    |      3 |          |              |           |
 | #Configuración      |     sí |          |              |           |
 | Exportación         |     no |          |              |           |
 | #Gráficos           |      3 |          |              |           |
-|                     |        |          |              |           |
+| Tipo herramienta    |on cloud|          |              |           |
