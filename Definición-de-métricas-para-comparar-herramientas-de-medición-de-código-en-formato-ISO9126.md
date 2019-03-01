@@ -2,9 +2,7 @@
 | Nombre medida      | Lenguaje de programación |
 |--------------------|--------------------------|
 | Propósito          |Saber la capacidad de la herramienta de medición de código para poder evaluar un proyecto desarrollado en cualquier lenguaje de programación                        |
-| Medición fórmula   | X = A/B
-A = número de lenguajes de programación aceptados en la herramienta a evaluar
-B = mayor número de lenguajes de programación aceptados del conjunto de todas las herramientas                         |
+| Medición fórmula   | X = A/B                                     A = número de lenguajes de programación aceptados en la herramienta a evaluar                                              B = mayor número de lenguajes de programación aceptados del conjunto de todas las herramientas                         |
 | Interpretación     | 0 <= X <=1
 Mejor cuanto más cerca a 1                          |
 | Tipo escala        | Absoluta                         |
