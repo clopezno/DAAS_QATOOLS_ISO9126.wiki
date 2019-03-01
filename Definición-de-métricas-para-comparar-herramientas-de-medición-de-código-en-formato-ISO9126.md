@@ -22,7 +22,7 @@
 
 | Nombre medida      | Servicio cloud  |
 |--------------------|-----------------|
-| Propósito          |Saber la capacidad de la herramienta de medición de código para poder ser utilizada independientemente o si solo acepta el ser utilizada en desde servicio cloud |
+| Propósito          |                 |
 | Medición fórmula   |                 |
 | Interpretación     |                 |
 | Tipo escala        |                 |
