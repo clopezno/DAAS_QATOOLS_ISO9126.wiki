@@ -7,4 +7,4 @@
 | #Configuración      | Verdadero | Falso | Verdadero |           |
 | Exportación         | Falso | Verdadero | Falso |           |
 | #Gráficos           |      3 | 1 / 3 = 0.333 | 5 / 7 = 0.714 |           |
-| Tipo herramienta    |on cloud| On cloud | On cloud |           |
+| Tipo ejecución    |on cloud| On cloud | On cloud |           |
