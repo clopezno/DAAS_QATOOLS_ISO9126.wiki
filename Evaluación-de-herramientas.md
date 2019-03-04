@@ -2,8 +2,8 @@
 |---------------------|--------|----------|--------------|-----------|
 | Lenguaje            |     29 | 10 / 29 = 0.345 | 10 / 29 = 0.345 |           |
 | Integración         |      7 | 3 / 7 = 0.429 | 3 / 7 = 0.429 |           |
-| #Métricas de código |      3 | 3 / 3 = 1 |              |           |
-| #Características    |      3 | 1 / 3 = 0.333 |              |           |
+| #Métricas de código |      3 | 3 / 3 = 1 | 4 / 4 = 1 |           |
+| #Características    |      3 | 1 / 3 = 0.333 | 3 / 3 = 1 |           |
 | #Configuración      | Verdadero | Falso | Verdadero |           |
 | Exportación         | Falso | Verdadero | Falso |           |
 | #Gráficos           |      3 | 1 / 3 = 0.333 | 5 / 7 = 0.714 |           |
