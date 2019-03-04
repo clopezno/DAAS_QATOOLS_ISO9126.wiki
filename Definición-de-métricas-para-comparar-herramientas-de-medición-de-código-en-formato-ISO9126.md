@@ -20,14 +20,14 @@
 | Fuente de medición | Tabla medición de herramientas de esta wiki (integración)                        |
 
 
-| Nombre medida      | Servicio cloud  |
-|--------------------|-----------------|
-| Propósito          |                 |
-| Medición fórmula   |                 |
-| Interpretación     |                 |
-| Tipo escala        |                 |
-| Tipo medida        |                 |
-| Fuente de medición |                 |
+| Nombre medida      | Tipo de servicio en que se utiliza |
+|--------------------|-----------------|-----------------|
+| Propósito          |Conocer el tipo de ejecución de la aplicación. |
+| Medición fórmula   |  Cloud / Aplicación escritorio |
+| Interpretación     | Mejor si emplea ambos métodos              |
+| Tipo escala        | Nominal                  |
+| Tipo medida        | 3 valores: Cloud, Escritorio, ambos                 |
+| Fuente de medición | Información de cada herramienta                 |
 
 
 | Nombre medida      | Cantidad de métricas(Lines of Code, Bugs Vulnerabilities, Code Smell, Coverage, Duplications) |
