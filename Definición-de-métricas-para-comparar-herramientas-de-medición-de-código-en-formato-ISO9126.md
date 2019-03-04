@@ -21,13 +21,13 @@
 
 
 | Nombre medida      | Tipo de servicio en que se utiliza |
-|--------------------|-----------------|-----------------|
-| Propósito          |Conocer el tipo de ejecución de la aplicación. |
+|--------------------|---------------------------------- |
+| Propósito          |Conocer el tipo de ejecución de la aplicación |
 | Medición fórmula   |  Cloud / Aplicación escritorio |
-| Interpretación     | Mejor si emplea ambos métodos              |
-| Tipo escala        | Nominal                  |
-| Tipo medida        | 3 valores: Cloud, Escritorio, ambos                 |
-| Fuente de medición | Información de cada herramienta                 |
+| Interpretación     | Mejor si emplea ambos métodos |
+| Tipo escala        | Nominal |
+| Tipo medida        | 3 valores: Cloud, Escritorio, ambos |
+| Fuente de medición | Información de cada herramienta |
 
 
 | Nombre medida      | Cantidad de métricas(Lines of Code, Bugs Vulnerabilities, Code Smell, Coverage, Duplications) |
