@@ -72,7 +72,7 @@
 
 | Nombre medida      | Número indicadores gráficos con los que trabaja |
 |--------------------|-------------------------------------------------|
-| Propósito          | Valorar la capacidad de la herramienta de medición de código de ayudarnos a interpretar los resultados por medio de gráficos                                                 |
+| Propósito          | Valorar la capacidad de la herramienta de medición de código de ayudarnos a interpretar los resultados por medio de gráficos                                           |
 | Medición fórmula   | X = A/B  - A = número de gráficos diferentes que ofrece la herramienta a evaluar.  - B = mayor número de gráficos del conjunto de todas las herramientas                                                                                 |
 | Interpretación     | 0 <= X <=1  - Mejor cuanto más cerca a 1                          |
 | Tipo escala        | Absoluta                         |
