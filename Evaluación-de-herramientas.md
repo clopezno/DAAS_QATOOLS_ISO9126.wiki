@@ -5,6 +5,6 @@
 | #Métricas de código |      3 | 3 / 3 = 1 |              |           |
 | #Características    |      3 | 1 / 3 = 0.333 |              |           |
 | #Configuración      | Verdadero | Falso |              |           |
-| Exportación         | Falso | Falso |              |           |
+| Exportación         | Falso | Verdadero |              |           |
 | #Gráficos           |      3 | 1 / 3 = 0.333 |              |           |
 | Tipo herramienta    |on cloud| On cloud |              |           |
