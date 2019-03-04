@@ -52,22 +52,22 @@
 
 | Nombre medida      | Configuración de reglas/issue/heurísticas de calidad |
 |--------------------|------------------------------------------------------|
-| Propósito          |                                                      |
-| Medición fórmula   |                                                      |
-| Interpretación     |                                                      |
-| Tipo escala        |                                                      |
-| Tipo medida        |                                                      |
-| Fuente de medición |                                                      |
+| Propósito          | Conocer si la herramienta permite configurar reglas, issues o heurísticas. |
+| Medición fórmula   | X = Verdadero o Falso. |
+| Interpretación     | X = Verdadero, si permite la configuración. - X = Falso, si no la permite. |
+| Tipo escala        | 2 Valores: Verdadero y Falso. |
+| Tipo medida        | X = Boolean |
+| Fuente de medición | Información de cada una de las herramientas. |
 
 
 | Nombre medida      | Exportación de resultados (cvs/html/xml) |
 |--------------------|------------------------------------------|
-| Propósito          |                                          |
-| Medición fórmula   |                                          |
-| Interpretación     |                                          |
-| Tipo escala        |                                          |
-| Tipo medida        |                                          |
-| Fuente de medición |                                          |
+| Propósito          | Conocer si la herramienta es capaz de exportar los datos. |
+| Medición fórmula   | X = Verdadero o Falso. |
+| Interpretación     | X = Verdadero, si permite la exportación. - X = Falso, si no lo permite. |
+| Tipo escala        | 2 Valores: Verdadero y Falso. |
+| Tipo medida        | X = Boolean |
+| Fuente de medición | Información de cada una de las herramientas. |
 
 
 | Nombre medida      | Número indicadores gráficos con los que trabaja |
