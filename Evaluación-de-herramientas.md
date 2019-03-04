@@ -6,5 +6,5 @@
 | #Características    |      3 | 1 / 3 = 0.333 | 3 / 3 = 1 |           |
 | #Configuración      | Verdadero | Falso | Verdadero |           |
 | Exportación         | Falso | Verdadero | Falso |           |
-| #Gráficos           |      3 | 1 / 3 = 0.333 | 5 / 7 = 0.714 |           |
+| #Gráficos           |      3 | 1 / 3 = 0.333 | 5 / 5 = 1 |           |
 | Tipo ejecución    |on cloud| On cloud | On cloud |           |
