@@ -56,7 +56,7 @@
 | Medición fórmula   | X = Verdadero o Falso. |
 | Interpretación     | X = Verdadero, si permite la configuración. - X = Falso, si no la permite. |
 | Tipo escala        | 2 Valores: Verdadero y Falso. |
-| Tipo medida        | X = Boolean |
+| Tipo medida        | Nominal |
 | Fuente de medición | Información de cada una de las herramientas. |
 
 
@@ -66,7 +66,7 @@
 | Medición fórmula   | X = Verdadero o Falso. |
 | Interpretación     | X = Verdadero, si permite la exportación. - X = Falso, si no lo permite. |
 | Tipo escala        | 2 Valores: Verdadero y Falso. |
-| Tipo medida        | X = Boolean |
+| Tipo medida        | Nominal |
 | Fuente de medición | Información de cada una de las herramientas. |
 
 
