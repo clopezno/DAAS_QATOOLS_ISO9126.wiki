@@ -14,7 +14,7 @@
 |--------------------|----------------------------------------------------------------------------------|
 | Propósito          | Saber la capacidad de la herramienta de medición de código para poderse integrar en cualquier repositorio de gestión de proyectos                                                                                 |
 | Medición fórmula   | X = A/B. Siendo A = número de repositorios en los que se puede integrar la herramienta a evaluar  y B = mayor número de repositorios aceptados del conjunto de todas las herramientas                                                                                 |
-| Interpretación     | 0 <= X <=1  - Mejor cuanto más cerca a 1                          |
+| Interpretación     | 0 <= X <=1.  Mejor cuanto más cerca a 1                          |
 | Tipo escala        | Ratio|
 | Tipo medida        | X = count/count A = count B = count                          |
 | Fuente de medición | Información oficial de la herramienta de medición                       |
@@ -74,7 +74,7 @@
 |--------------------|-------------------------------------------------|
 | Propósito          | Valorar la capacidad de la herramienta de medición de código de ayudarnos a interpretar los resultados por medio de gráficos                                           |
 | Medición fórmula   | X = A/B. Siendo A = número de gráficos diferentes que ofrece la herramienta a evaluar y B = mayor número de gráficos del conjunto de todas las herramientas                                                                                 |
-| Interpretación     | 0 <= X <=1  - Mejor cuanto más cerca a 1                          |
+| Interpretación     | 0 <= X <=1.  Mejor cuanto más cerca a 1                          |
 | Tipo escala        | Ratio |
 | Tipo medida        | X = count/count A = count B = count                          |
 | Fuente de medición | Información oficial de la herramienta de medición                        |
