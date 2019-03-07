@@ -28,13 +28,13 @@ Codacy es una herramienta de análisis de código y calidad sencilla de utilizar
 
 Fijándonos en la tabla de evaluación podemos destacar las siguientes virtudes y defectos (comparándola a las otras dos herramientas que están incluidas a la hora de redactar estas conclusiones).
 
-## Virtudes:
+#### Virtudes:
 - Gran número de lenguajes de programación que permite evaluar. Codacy es capaz de evaluar 30 lenguajes de programación frente a los 10 de Codebeat y Code Climate. Esta característica adquiere una mayor importancia si el lenguaje elegido para el desarrollo de la aplicación a controlar sólo está incluido en Codacy.
 - Integración. Capaz de integrarse con 7 repositorios frente a 3 de Codebeat y Code Climate.
 - Características.  3 características. Igual número que Code Climate. Muy por debajo se queda Codebeat con una única.
 - Configuración. Permitido al igual que Code Climate y a diferencia de Codebeat
 
-## Defectos:
+#### Defectos:
 - Exportación. No se permite exportar resultados. A diferencia de Codebeat que sí que se permite.
 - Gráficos. Pobre representación gráfica (0.6). Aunque es cierto que Codebeat está por debajo (0.2), CodeClimate está muy por encima (5/5)
 
