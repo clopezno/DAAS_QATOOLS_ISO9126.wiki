@@ -20,3 +20,25 @@ Es inferior en cuanto a lenguajes soportados que Codacy y es similar a Codebeat.
 Es mejor que el resto en gráficos, siendo este su punto fuerte ya que de un solo vistazo nos permite ver los aspectos más relevantes del análisis realizado.
 
 Su ejecución es únicamente online. Pero dispone de un plug-in utilizable con Github. lo cuál es una ventaja competitiva frente al resto de opciones.
+
+
+### Conclusiones sobre Codacy:
+
+Codacy es una herramienta de análisis de código y calidad sencilla de utilizar, en la que se ofrece de forma rápida todas las funcionalidades necesarias y que permite una configuración altamente personalizada.
+
+Fijándonos en la tabla de evaluación podemos destacar las siguientes virtudes y defectos (comparándola a las otras dos herramientas que están incluidas a la hora de redactar estas conclusiones).
+
+## Virtudes:
+- Gran número de lenguajes de programación que permite evaluar. Codacy es capaz de evaluar 30 lenguajes de programación frente a los 10 de Codebeat y Code Climate. Esta característica adquiere una mayor importancia si el lenguaje elegido para el desarrollo de la aplicación a controlar sólo está incluido en Codacy.
+- Integración. Capaz de integrarse con 7 repositorios frente a 3 de Codebeat y Code Climate.
+- Características.  3 características. Igual número que Code Climate. Muy por debajo se queda Codebeat con una única.
+- Configuración. Permitido al igual que Code Climate y a diferencia de Codebeat
+
+## Defectos:
+- Exportación. No se permite exportar resultados. A diferencia de Codebeat que sí que se permite.
+- Gráficos. Pobre representación gráfica (0.6). Aunque es cierto que Codebeat está por debajo (0.2), CodeClimate está muy por encima (5/5)
+
+Por eso, podemos asegurar que, comparándola con Codebeat y Code Climate en la tabla de evaluación de herramientas, Codacy nos ofrece mayores prestaciones.
+Está por encima en lenguajes, integración.
+Tiene el valor más alto, junto otras, en características y configuración.
+Tan sólo está ligeramente por debajo al resto en métricas de código y gráficos.
