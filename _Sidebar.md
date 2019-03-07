@@ -9,6 +9,6 @@
 # PG03_Valores umbrales de medidas de código 
 * [Objetivos y requisitos](https://github.com/clopezno/DAAS_QATOOLS_ISO9126/wiki/PG03_Objetivos-y-requisitos)
 * [Enunciado](https://github.com/clopezno/DAAS_QATOOLS_ISO9126/wiki/PG03_Enunciado)
-* Resultados obtenidos por los estudiantes((https://github.com/clopezno/DAAS_QATOOLS_ISO9126/wiki/PG03_Resultados)
+* [Resultados obtenidos por los estudiantes](https://github.com/clopezno/DAAS_QATOOLS_ISO9126/wiki/PG03_Resultados)
     * [Descripcion de componentes](https://github.com/clopezno/DAAS_QATOOLS_ISO9126/wiki/PG03_Componentes)
     * [Intervalos de medidas Orientadas a Objetos](https://github.com/clopezno/DAAS_QATOOLS_ISO9126/wiki/PG03_Intervalos)
