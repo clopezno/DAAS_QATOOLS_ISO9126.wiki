@@ -1,0 +1,2 @@
+En esta sesión de prácticas cada estudiante han realizado una medición de cuatro sistemas software relacionados bajo una temática concreta. El resultado consiste en proponer un intervalo de valores recomendables para cada una de las métricas propuestas a partir de los datos observados empíricamente.
+Este informe presenta un resumen de los datos obtenidos por los cuatro estudiantes de la asignatura de Desarrollo Avanzado de Sistemas Software de 4º Curso del Grado en Ingeniería Informática de la Universidad de Burgos online.
