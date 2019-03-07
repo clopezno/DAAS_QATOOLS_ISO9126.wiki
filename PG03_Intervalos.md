@@ -12,7 +12,8 @@ En este apartado se presentan un resumen de los intervalos propuestos por los es
 |                  |    |    |   |   |    |              |
 
 ### Métricas de clases
-Chidamber y Kemerer
+**Chidamber y Kemerer**
+
 | Nombre apellidos | WMC | RPC | CBO | LCOM | DIT | NOC | NLOC totales |
 |------------------|-----|-----|-----|------|-----|-----|--------------|
 | Estudiante 1     |     |     |     |      |     |     |              |
@@ -24,7 +25,8 @@ Chidamber y Kemerer
 |                  |     |     |     |      |     |     |              |
 |                  |     |     |     |      |     |     |              |
 
-Lorenz y Kidd
+**Lorenz y Kidd**
+
 | Nombre apellidos | SIX | APPM| PIM | NIM  | NIV | NCM | NLOC totales |
 |------------------|-----|-----|-----|------|-----|-----|--------------|
 | Estudiante 1     |     |     |     |      |     |     |              |
