@@ -5,7 +5,7 @@
 | Medición fórmula   | X = A.  Siendo A = número de lenguajes de programación aceptados en la herramienta a evaluar                                                                     |
 | Interpretación     | Mejor cuanto mayor sea el número de lenguajes de programación aceptados    |
 | Tipo escala        | Absoluta                         |
-| Tipo medida        | X = count A = count B                          |
+| Tipo medida        | X = count A                          |
 | Fuente de medición | Información oficial de la herramienta de medición                        |
 
 
