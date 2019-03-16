@@ -4,6 +4,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente                           | NLOC totales |
 |------------------|------------------------------------------------------|--------------|
+| Raúl Ollés       | Barcode Reader                                       |              |
 | Estudiante 1     | Mineria de datos                                     |              |
 | Estudiante 2     | Lectores de código y terminales punto de venta       |              |
 | ...              | Editores musicales                                   |              |
