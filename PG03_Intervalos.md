@@ -3,7 +3,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 ### Métricas de paquetes
 | Nombre apellidos | NA |NCL |NM |TLLOC |
 |------------------|----|----|---|------|
-| Estudiante 1     |    |    |   |      |
+| Raúl Ollés       |0,00-4,88|0,00-6,40|0,00-11,70|617,533-709,752|
 | Estudiante 2     |    |    |   |      |
 | ...              |    |    |   |      |
 |                  |    |    |   |      |
