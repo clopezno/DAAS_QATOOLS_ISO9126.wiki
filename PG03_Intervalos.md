@@ -30,7 +30,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 | Nombre apellidos | NA  | NM  | NOS | TLLOC|
 |------------------|-----|-----|-----|------|
-| Estudiante 1     |     |     |     |      |
+| Raúl Ollés       |0,44-2,13|1,00-3,89|1,84-19,33|8,03-39,43|
 | Estudiante 2     |     |     |     |      |
 | ...              |     |     |     |      |
 |                  |     |     |     |      |
@@ -44,7 +44,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 | Nombre apellidos | McCC | TLLOC      |
 |------------------|------|------------|
-| Estudiante 1     |      |            |
+| Raúl Ollés       |1,00-2,42|4,00-13,67|
 | Estudiante 2     |      |            |
 | ...              |      |            |
 |                  |      |            |
