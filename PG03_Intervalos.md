@@ -3,7 +3,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 ### Métricas de paquetes
 | Nombre apellidos | NA |NCL |NM |TLLOC |
 |------------------|----|----|---|------|
-| Raúl Ollés       |0,00-4,88|0,00-6,40|0,00-11,70|617,533-709,752|
+| Raúl Ollés       |0,00-4,88|0,00-6,40|0,00-11,70|617,53-709,75|
 | Estudiante 2     |    |    |   |      |
 | ...              |    |    |   |      |
 |                  |    |    |   |      |
@@ -15,9 +15,9 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 ### Métricas de clases
 **Chidamber y Kemerer**
 
-| Nombre apellidos | WMC | RPC | CBO | LCOM5| DIT | NOC |   TLLOC      |
-|------------------|-----|-----|-----|------|-----|-----|--------------|
-| Estudiante 1     |     |     |     |      |     |     |              |
+| Nombre apellidos |   WMC   |   RPC   |   CBO   |   LCOM5 |   DIT   |    NOC  |  TLLOC   |
+|------------------|---------|---------|---------|---------|------- -|---------|----------|
+| Raúl Ollés       |1,58-9,86|1,58-4,94|0,58-1,47|0,87-1,25|0,00-0,00|0,00-0,00|8,03-39,43|
 | Estudiante 2     |     |     |     |      |     |     |              |
 | ...              |     |     |     |      |     |     |              |
 |                  |     |     |     |      |     |     |              |
