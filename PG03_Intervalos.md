@@ -15,10 +15,10 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 ### Métricas de clases
 **Chidamber y Kemerer**
 
-| Nombre apellidos |   WMC   |   RPC   |   CBO   |   LCOM5 |   DIT   |    NOC  |  TLLOC   |
+| Nombre apellidos |   WMC   |   RFC   |   CBO   |   LCOM5 |   DIT   |    NOC  |  TLLOC   |
 |------------------|---------|---------|---------|---------|---------|---------|----------|
 | Raúl Ollés       |1,58-9,86|1,58-4,94|0,58-1,47|0,87-1,25|0,00-0,00|0,00-0,00|8,03-39,43|
-| Estudiante 2     |     |     |     |      |     |     |              |
+| Roberto Luquero  |1,33-42,33|2,00-26,25|0,00-21,00|1,00-2,33|0,00-4,67|0,00-1,33|12,33-175,25|
 | ...              |     |     |     |      |     |     |              |
 |                  |     |     |     |      |     |     |              |
 |                  |     |     |     |      |     |     |              |
@@ -31,7 +31,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Nombre apellidos | NA  | NM  | NOS | TLLOC|
 |------------------|-----|-----|-----|------|
 | Raúl Ollés       |0,44-2,13|1,00-3,89|1,84-19,33|8,03-39,43|
-| Estudiante 2     |     |     |     |      |
+| Roberto Luquero  |0,00-45,67|0,00-53,83|1,33-98,50|12,33-175,25|
 | ...              |     |     |     |      |
 |                  |     |     |     |      |
 |                  |     |     |     |      |
@@ -45,7 +45,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Nombre apellidos | McCC | TLLOC      |
 |------------------|------|------------|
 | Raúl Ollés       |1,00-2,42|4,00-13,67|
-| Estudiante 2     |      |            |
+| Roberto Luquero  |1,00-3,33|3,00-13,67|
 | ...              |      |            |
 |                  |      |            |
 |                  |      |            |
