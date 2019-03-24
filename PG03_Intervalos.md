@@ -4,7 +4,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Nombre apellidos | NA |NCL |NM |TLLOC |
 |------------------|----|----|---|------|
 | Raúl Ollés       |0,00-4,88|0,00-6,40|0,00-11,70|617,53-709,75|
-| Estudiante 2     |    |    |   |      |
+| Roberto Luquero  |0,00-199,33|0,00-36,83|0,00-304,00|0,00-3756,83|
 | ...              |    |    |   |      |
 |                  |    |    |   |      |
 |                  |    |    |   |      |    
