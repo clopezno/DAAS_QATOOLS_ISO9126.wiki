@@ -4,7 +4,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Nombre apellidos | NA |NCL |NM |TLLOC |
 |------------------|----|----|---|------|
 | Raúl Ollés       |0,00-4,88|0,00-6,40|0,00-11,70|617,53-709,75|
-| Roberto Luquero  |0,00-199,33|0,00-36,83|0,00-304,00|0,00-3756,83|
+| Roberto Luquero  |12,14-73,77|5,33-21,25|23,13-105,30|314,02-1652,54|
 | ...              |    |    |   |      |
 |                  |    |    |   |      |
 |                  |    |    |   |      |    
@@ -18,7 +18,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Nombre apellidos |   WMC   |   RFC   |   CBO   |   LCOM5 |   DIT   |    NOC  |  TLLOC   |
 |------------------|---------|---------|---------|---------|---------|---------|----------|
 | Raúl Ollés       |1,58-9,86|1,58-4,94|0,58-1,47|0,87-1,25|0,00-0,00|0,00-0,00|8,03-39,43|
-| Roberto Luquero  |1,33-42,33|2,00-26,25|0,00-21,00|1,00-2,33|0,00-4,67|0,00-1,33|12,33-175,25|
+| Roberto Luquero  |2,04-14,34|5,19-17,97|4,58-13,03|1,00-1,04|1,74-2,78|0,00-0,04|15,85-84,78|
 | ...              |     |     |     |      |     |     |              |
 |                  |     |     |     |      |     |     |              |
 |                  |     |     |     |      |     |     |              |
@@ -31,7 +31,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Nombre apellidos | NA  | NM  | NOS | TLLOC|
 |------------------|-----|-----|-----|------|
 | Raúl Ollés       |0,44-2,13|1,00-3,89|1,84-19,33|8,03-39,43|
-| Roberto Luquero  |0,00-45,67|0,00-53,83|1,33-98,50|12,33-175,25|
+| Roberto Luquero  |4,22-11,15|8,39-14,17|4,66-40,05|15,85-84,78|
 | ...              |     |     |     |      |
 |                  |     |     |     |      |
 |                  |     |     |     |      |
@@ -45,7 +45,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Nombre apellidos | McCC | TLLOC      |
 |------------------|------|------------|
 | Raúl Ollés       |1,00-2,42|4,00-13,67|
-| Roberto Luquero  |1,00-3,33|3,00-13,67|
+| Roberto Luquero  |1,00-2,56|3,67-10,82|
 | ...              |      |            |
 |                  |      |            |
 |                  |      |            |
