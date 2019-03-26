@@ -6,22 +6,21 @@ Para la identificación de defectos se utilizan herramientas específicas (InCod
 ### Clases con defectos
 
 
-**Defectos dentro de clases- Medibles **
+**Defectos dentro de clases- Medibles**
 
-**Defectos dentro de clases- Complejidad innecesaria **
+**Defectos dentro de clases- Complejidad innecesaria**
 
 **Defectos dentro de clases -  DuplicaciónLógica condicional**
 
-**Defectos entre clases - Datos **
+**Defectos entre clases - Datos**
 
-**Defectos entre clases – Herencia **
+**Defectos entre clases – Herencia**
 
-**Defectos entre clases – Responsabilidad **
+**Defectos entre clases – Responsabilidad**
 
-**Defectos entre clases- Adecuación al cambio **
+**Defectos entre clases- Adecuación al cambio**
 
 **Defectos entre clases- Biblioteca de clases**
-
 
 
 ### Métodos con defectos
