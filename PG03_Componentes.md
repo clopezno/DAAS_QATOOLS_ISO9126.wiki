@@ -7,6 +7,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | Raúl Ollés       | Barcode Reader                                       |1.688         |
 | Roberto Luquero  | Mineria de datos                                     |73.025        |
 | Javier García    | Lector de PDF                                        |-------       |
+| L. Fernández   | Frameworks desarrollo web                    |608.020       |
 | Estudiante 2     | Lectores de código y terminales punto de venta       |              |
 | ...              | Editores musicales                                   |              |
 |                  | Juegos didácticos, cubos de ruby, sudoku             |              |
