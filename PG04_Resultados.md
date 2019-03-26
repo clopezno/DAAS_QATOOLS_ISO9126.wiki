@@ -1,0 +1,2 @@
+En esta sesión de prácticas cada estudiante ha realizado un análisis estático de código sobre el mismo código fuente Java para identificar defectos . El resultado consiste en identificar entidades de código (paquetes, clases, métodos) que tengan algún defecto de diseño del catálogo de Martin Fowler según la clasificación de Wake.
+Este informe presenta un resumen de los datos obtenidos por los cuatro estudiantes de la asignatura de Desarrollo Avanzado de Sistemas Software de 4º Curso del Grado en Ingeniería Informática de la Universidad de Burgos online.
