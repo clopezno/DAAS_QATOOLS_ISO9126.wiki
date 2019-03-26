@@ -12,3 +12,12 @@
 * [Resultados obtenidos por los estudiantes](https://github.com/clopezno/DAAS_QATOOLS_ISO9126/wiki/PG03_Resultados)
     * [Descripcion de componentes](https://github.com/clopezno/DAAS_QATOOLS_ISO9126/wiki/PG03_Componentes)
     * [Intervalos de medidas Orientadas a Objetos](https://github.com/clopezno/DAAS_QATOOLS_ISO9126/wiki/PG03_Intervalos)
+
+***
+# PG_C04 Evaluación de la facilidad de mantenimiento. Identificación de defectos de código.
+* [Objetivos y requisitos](https://github.com/clopezno/DAAS_QATOOLS_ISO9126/wiki/PG04_Objetivosy-Requisitos-_-Defectos_Dise%C3%B1o)
+* [Enunciado](https://github.com/clopezno/DAAS_QATOOLS_ISO9126/wiki/PG04_-Enunciado)
+* [Resultados obtenidos por los estudiantes](https://github.com/clopezno/DAAS_QATOOLS_ISO9126/wiki/PG04_Resultados)
+    * [Descripcion de componentes]()
+    * [Entidades con defectos](https://github.com/clopezno/DAAS_QATOOLS_ISO9126/wiki/PG04_Entidades-con-defecto)
+
