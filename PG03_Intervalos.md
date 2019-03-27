@@ -49,7 +49,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |------------------|------|------------|
 | Raúl Ollés       |1,00-2,42|4,00-13,67|
 | Roberto Luquero  |1,00-2,56|3,67-10,82|
-| Javier García    |  0-0    |   0-0    |
+| Javier García    |  1,00-2,14    |   3,00-9,75    |
 | L. Fernández |1-1|3,79-9,04|
 |                  |      |            |
 |                  |      |            |
