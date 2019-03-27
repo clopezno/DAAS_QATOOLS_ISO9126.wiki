@@ -37,8 +37,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Raúl Ollés       |0,44-2,13|1,00-3,89|1,84-19,33|8,03-39,43|
 | Roberto Luquero  |4,22-11,15|8,39-14,17|4,66-40,05|15,85-84,78|
 | Javier García    |  0-0   |  0-0   |   0-0  |   0-0   |
-|                  |     |     |     |      |
-|                  |     |     |     |      |
+| L.Fernandez    |  0,83-20,56|2,89-94,37|2,06-21,98|9,88-52,37|
 |                  |     |     |     |      |
 |                  |     |     |     |      |
 |                  |     |     |     |      |
@@ -51,6 +50,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Raúl Ollés       |1,00-2,42|4,00-13,67|
 | Roberto Luquero  |1,00-2,56|3,67-10,82|
 | Javier García    |  0-0    |   0-0    |
+| L. Fernández |1-1|3,79-9,04|
 |                  |      |            |
 |                  |      |            |
 |                  |      |            |
