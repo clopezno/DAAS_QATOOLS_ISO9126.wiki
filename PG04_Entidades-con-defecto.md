@@ -42,7 +42,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
-|            |           |             |          |                         |                         |
+| Switch Statement | Clase | WeatherUtils | Toda la clase  https://github.com/davidmigloz/go-bees/blob/master/app/src/main/java/com/davidmiguel/gobees/utils/WeatherUtils.java | VG, NLOC=437(clase de mayor tamaño del proyecto) | PMD y SourceMeter |
 |            |           |             |          |                         |                         |
 |            |           |             |          |                         |                         |
 |            |           |             |          |                         |                         |
