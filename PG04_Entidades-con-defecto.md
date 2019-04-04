@@ -51,7 +51,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
-|            |           |             |          |                         |                         |
+| Data Class | Clase | MeteoRecord  | Toda clase https://github.com/davidmigloz/go-bees/blob/master/app/src/main/java/com/davidmiguel/gobees/data/model/MeteoRecord.java | LCOM  | InCode y Visual: sólo métodos set() y get() |
 |            |           |             |          |                         |                         |
 |            |           |             |          |                         |                         |
 |            |           |             |          |                         |                         |
