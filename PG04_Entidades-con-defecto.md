@@ -52,7 +52,7 @@ C6: Otras consultas aplicadas para la detección.
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
 | Data Class | Clase | MeteoRecord  | Toda clase https://github.com/davidmigloz/go-bees/blob/master/app/src/main/java/com/davidmiguel/gobees/data/model/MeteoRecord.java | LCOM  | InCode y Visual: sólo métodos set() y get() |
-|            |           |             |          |                         |                         |
+| Data Class | Clase | Definicion | Toda la clase: https://github.com/rlp0019/Activiti-Api/blob/master/src/motormetricas/Descripcion.java | WOC = 0%  < 33% (mín) - Indica  que la clase en su totalidad está compuesta por variables y métodos de acceso a las mismas. NOAM > 5 (máx) y WMC = 10 < 50 (máx) – Indica que a pesar de tener muchos métodos de acceso, la clase tiene una complejidad de métodos baja. | inCode y PMD |
 |            |           |             |          |                         |                         |
 |            |           |             |          |                         |                         |
 
@@ -97,7 +97,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
-|            |           |             |          |                         |                         |
+| Long Method | Método | FachadaMetricasGitHub | Líneas 87 a 239: https://github.com/rlp0019/Activiti-Api/blob/master/src/motormetricas/ResultadoMetrica.java | TLLOC = 151 > 104 (máx) | PMD y SourceMeter |
 |            |           |             |          |                         |                         |
 |            |           |             |          |                         |                         |
 |            |           |             |          |                         |                         |
