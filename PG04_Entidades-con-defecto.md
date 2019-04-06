@@ -97,7 +97,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
-| Long Method | Método | FachadaMetricasGitHub | Líneas 87 a 239: https://github.com/rlp0019/Activiti-Api/blob/master/src/motormetricas/ResultadoMetrica.java | TLLOC = 151 > 104 (máx) | PMD y SourceMeter |
+| Long Method | Método | FachadaMetricasGitHub | Líneas 87 a 239: https://github.com/rlp0019/Activiti-Api/blob/master/src/lector/FachadaMetricasGitHub.java | TLLOC = 151 > 104 (máx) | PMD y SourceMeter |
 |            |           |             |          |                         |                         |
 |            |           |             |          |                         |                         |
 |            |           |             |          |                         |                         |
