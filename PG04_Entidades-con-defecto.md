@@ -25,7 +25,7 @@ C6: Otras consultas aplicadas para la detección.
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
 |Long Method |Método     |GetStringFromWeatherCondition()| Líneas 194 - 436  https://github.com/davidmigloz/go-bees/blob/master/app/src/main/java/com/davidmiguel/gobees/utils/WeatherUtils.java       | CLOC = 9 (máximo) NLOC = 212 (Máximo) VG alto | PMD y SourceMeter |
-|            |           |             |          |                         |                         |
+|     Data Class       |    Clase       |       MeteoRecord      |    33-265 https://github.com/davidmigloz/go-bees/tree/master/app/src/main/java/com/davidmiguel/gobees/data/model      |           -              |   inCode                      |
 |            |           |             |          |                         |                         |
 |            |           |             |          |                         |                         |
 
