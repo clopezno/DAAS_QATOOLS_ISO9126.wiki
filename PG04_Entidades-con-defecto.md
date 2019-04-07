@@ -25,7 +25,7 @@ C6: Otras consultas aplicadas para la detección.
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
 |Long Method |Método     |GetStringFromWeatherCondition()| Líneas 194 - 436  https://github.com/davidmigloz/go-bees/blob/master/app/src/main/java/com/davidmiguel/gobees/utils/WeatherUtils.java       | CLOC = 9 (máximo) NLOC = 212 (Máximo) VG alto | PMD y SourceMeter |
-|     Data Class       |    Clase       |       MeteoRecord      |    33-265 https://github.com/davidmigloz/go-bees/tree/master/app/src/main/java/com/davidmiguel/gobees/data/model      |           -              |   inCode                      |
+
 |            |           |             |          |                         |                         |
 |            |           |             |          |                         |                         |
 
@@ -53,6 +53,7 @@ C6: Otras consultas aplicadas para la detección.
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
 | Data Class | Clase | MeteoRecord  | Toda clase https://github.com/davidmigloz/go-bees/blob/master/app/src/main/java/com/davidmiguel/gobees/data/model/MeteoRecord.java | LCOM  | InCode y Visual: sólo métodos set() y get() |
 | Data Class | Clase | Definicion | Toda la clase: https://github.com/rlp0019/Activiti-Api/blob/master/src/motormetricas/Descripcion.java | WOC = 0%  < 33% (mín) - Indica  que la clase en su totalidad está compuesta por variables y métodos de acceso a las mismas. NOAM > 5 (máx) y WMC = 10 < 50 (máx) – Indica que a pesar de tener muchos métodos de acceso, la clase tiene una complejidad de métodos baja. | inCode y PMD |
+|     Data Class       |    Clase       |       MeteoRecord      |    33-265 https://github.com/davidmigloz/go-bees/tree/master/app/src/main/java/com/davidmiguel/gobees/data/model      |           -              |   inCode                      |
 |            |           |             |          |                         |                         |
 |            |           |             |          |                         |                         |
 
