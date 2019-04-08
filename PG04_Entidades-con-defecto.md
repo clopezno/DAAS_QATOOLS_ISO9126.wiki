@@ -101,5 +101,6 @@ C6: Otras consultas aplicadas para la detección.
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
 | Long Method | Método | FachadaMetricasGitHub | Líneas 87 a 239: https://github.com/rlp0019/Activiti-Api/blob/master/src/lector/FachadaMetricasGitHub.java | TLLOC = 151 > 104 (máx) | PMD y SourceMeter |
 |    Feature Envy        |    Método       |  generateHive           |      207-227 https://github.com/davidmigloz/go-bees/tree/master/app/src/main/java/com/davidmiguel/gobees/data/source/local    |          -               |        inCode                 |
+|    Feature Envy        |    Método       |  parseCurrentWeatherJson          |      74-169 https://github.com/davidmigloz/go-bees/blob/master/app/src/main/java/com/davidmiguel/gobees/data/source/network/OpenWeatherMapUtils.java    |          -               |        inCode                 |
 |            |           |             |          |                         |                         |
 |            |           |             |          |                         |                         |
