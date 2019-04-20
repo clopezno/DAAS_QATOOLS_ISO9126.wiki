@@ -42,12 +42,13 @@
 
 | Nombre medida      | Número de características  (Reliability, Security, Maintainability...) |
 |--------------------|------------------------------------------------------------------------|
-| Propósito          |                                                                        |
-| Medición fórmula   |                                                                        |
-| Interpretación     |                                                                        |
-| Tipo escala        |                                                                        |
-| Tipo medida        |                                                                        |
-| Fuente de medición |                                                                        |
+| Propósito          | Conocer la capacidad de la herramienta para aportar información referente a distintas
+características del software                                                                       |
+| Medición fórmula   | X = A/B. Siendo A = número de características informadas por la herramienta a evaluar y B = mayor número de características del conjunto de herramientas evaluadas                                                                       |
+| Interpretación     | 0 <= X <=1. Mejor cuanto más cerca a 1                                                                       |
+| Tipo escala        | Ratio                                                                       |
+| Tipo medida        | X = count/count A = count B = count                                                                          |
+| Fuente de medición | Evaluación manual de la herramienta                                                                       |
 
 
 | Nombre medida      | Configuración de reglas/issue/heurísticas de calidad |
