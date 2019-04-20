@@ -42,3 +42,17 @@ Por eso, podemos asegurar que, comparándola con Codebeat y Code Climate en la t
 Está por encima en lenguajes, integración.
 Tiene el valor más alto, junto otras, en características y configuración.
 Tan sólo está ligeramente por debajo al resto en métricas de código y gráficos.
+
+### Conclusiones sobre Sonarqube:
+
+Sonarqube (anteriormente conocido como Sonar) ha sido una herramienta pionera en
+la industría de software de análisis de código y calidad. Los resultados de la evaluación 
+confirman que aún a día de hoy es una muy buena opción: 
+- Soporta un gran número de lenguajes de programación (23), cerca del primer clasificado en
+esta categoría  (Codacy - 30 lenguajes) y con una gran ventaja sobre el siguiente clasificado en esta categoría (Codebeat, Code Climate - 10 lenguajes). 
+- Es la herramienta más versátil en cuanto al tipo de servicio. Además de ofrecer un servicio SaaS, Sonarqube puede descargarse e instalarse en un servidor de forma que puede ser accesible offline. 
+- Es líder en cuanto a características del software que permite medir (Reliability, Security, Maintainability, Coverage, Duplications, Size, Complexity), si bien es posible que en la evaluación del resto de herramientas  solo se hayan considerado tres características (Reliability, Security, Maintainability...)
+- Permite la configuración de métricas así como el mantenimiento de diversos perfiles de los conjuntos de métricas.
+- Se integra con los repositorios online más importantes (Github y Bitbucket) así como con Azure Repos.
+- No permite exportación de informes si bien ofrece la posibilidad de acceder a los datos "en bruto" a través de API 
+- Ofrece gráficos que permiten identificar de un vistazo los puntos más conflictivos del código así como la evolución de valores de las distintas métricas.
