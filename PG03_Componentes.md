@@ -10,7 +10,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | L. Fernández   | Frameworks desarrollo web                    |608.020       |
 | Estudiante 2     | Lectores de código y terminales punto de venta       |              |
 | ...              | Editores musicales                                   |              |
-|                  | Juegos didácticos, cubos de ruby, sudoku             |              |
+| Carolina Colina  | Juegos didácticos, cubos de ruby, sudoku             |              |
 |                  | Utilidades de seguridad, encriptación, firma digital |              |
 |                  | ....                                                 |              |
 |                  |                                                      |              |
