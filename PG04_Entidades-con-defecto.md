@@ -77,6 +77,10 @@ C6: Otras consultas aplicadas para la detección.
 | Feature Envy | Método | testQuartiles | Líneas 183-228: https://github.com/rlp0019/Activiti-Api/blob/master/test/test/PrincipalTest.java | - | inCode y PMD |
 | Feature Envy | Método | addMetricasProyecto | Líneas 145-154: https://github.com/rlp0019/Activiti-Api/blob/master/src/motormetricas/csv/ManagerCSV.java | - | inCode y PMD |
 | Feature Envy | Método | testSeparadorMetricasCSV | Líneas 234-270: https://github.com/rlp0019/Activiti-Api/blob/master/test/test/PrincipalTest.java | - | inCode y PMD |
+| Message Chains | Método | getMetricas | Líneas 75-108: https://github.com/rlp0019/Activiti-Api/blob/master/src/motormetricas/ResultadoMetrica.java | - | inCode |
+| Message Chains | Método | comparaValores | Líneas 441-478: https://github.com/rlp0019/Activiti-Api/blob/master/src/lector/FachadaMetricasGitHub.java | - | inCode y PMD |
+| Message Chains | Método | comparar | Líneas 386-430: https://github.com/rlp0019/Activiti-Api/blob/master/src/lector/FachadaMetricasGitHub.java | - | inCode y PMD |
+| Message Chains | Método | generarArchivo | Líneas 567-574: https://github.com/rlp0019/Activiti-Api/blob/master/src/lector/FachadaMetricasGitHub.java | - | inCode |
 |            |           |             |          |                         |                         |
 |            |           |             |          |                         |                         |
 |            |           |             |          |                         |                         |
