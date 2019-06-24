@@ -55,7 +55,8 @@ C6: Otras consultas aplicadas para la detección.
 | Data Class | Clase | Definicion | Toda la clase: https://github.com/rlp0019/Activiti-Api/blob/master/src/motormetricas/Descripcion.java | WOC = 0%  < 33% (mín) - Indica  que la clase en su totalidad está compuesta por variables y métodos de acceso a las mismas. NOAM > 5 (máx) y WMC = 10 < 50 (máx) – Indica que a pesar de tener muchos métodos de acceso, la clase tiene una complejidad de métodos baja. | inCode y PMD |
 |     Data Class       |    Clase       |       MeteoRecord      |    33-265 https://github.com/davidmigloz/go-bees/tree/master/app/src/main/java/com/davidmiguel/gobees/data/model      |           -              |   inCode                      |
 |     Data Clump       |    Clase       |       GoBeesDataSource.getRecording      |    https://github.com/davidmigloz/go-bees/blob/master/app/src/main/java/com/davidmiguel/gobees/data/source/GoBeesDataSource.java     |           -              |   inCode                      |
-|            |           |             |          |                         |                         |
+| Data Class | Clase | Descripcion | Toda la clase: https://github.com/rlp0019/Activiti-Api/blob/master/src/motormetricas/Descripcion.java | WOC=0%; NOPA=0; NOAM=9; WMC=10 | inCode y PMD |
+| Data Class | Clase | SeparadorMetricas| Toda la clase: https://github.com/rlp0019/Activiti-Api/blob/master/src/motormetricas/csv/SeparadorMetricas.java | WOC=0%; NOPA=0; NOAM=18; WMC=32 | inCode y PMD |
 |            |           |             |          |                         |                         |
 
 **Defectos entre clases – Herencia**
@@ -71,7 +72,11 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
-|            |           |             |          |                         |                         |
+| Feature Envy | Método | creaDatosTabla | Líneas 217-257: https://github.com/rlp0019/Activiti-Api/blob/master/src/motormetricas/csv/ManagerCSV.java | - | inCode |
+| Feature Envy | Método | getMetricasRepositorioHtml | Líneas 260-290: https://github.com/rlp0019/Activiti-Api/blob/master/src/gui/PrincipalFX.java | - | inCode y PMD |
+| Feature Envy | Método | testQuartiles | Líneas 183-228: https://github.com/rlp0019/Activiti-Api/blob/master/test/test/PrincipalTest.java | - | inCode y PMD |
+| Feature Envy | Método | addMetricasProyecto | Líneas 145-154: https://github.com/rlp0019/Activiti-Api/blob/master/src/motormetricas/csv/ManagerCSV.java | - | inCode y PMD |
+| Feature Envy | Método | testSeparadorMetricasCSV | Líneas 234-270: https://github.com/rlp0019/Activiti-Api/blob/master/test/test/PrincipalTest.java | - | inCode y PMD |
 |            |           |             |          |                         |                         |
 |            |           |             |          |                         |                         |
 |            |           |             |          |                         |                         |
