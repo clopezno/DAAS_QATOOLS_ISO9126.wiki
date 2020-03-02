@@ -30,7 +30,7 @@ Fijándonos en la tabla de evaluación podemos destacar las siguientes virtudes 
 
 #### Virtudes:
 - Gran número de lenguajes de programación que permite evaluar. Codacy es capaz de evaluar 30 lenguajes de programación frente a los 10 de Codebeat y Code Climate. Esta característica adquiere una mayor importancia si el lenguaje elegido para el desarrollo de la aplicación a controlar sólo está incluido en Codacy. Pero también puede desvirtuar la valoración, ya que habría que analizar para cada lenguaje el porcentaje de utilización que tiene en el mundo de la programación. Sería posible que con los 10 programas que analiza Codebeat y Code Climate se llegase al 99% de los lenguajes y que Codacy no incluyese alguno de los lenguajes importantes. Por eso, se debería modificar o ampliar esta métrica, incluyendo de alguna forma los lenguajes en concreto y su porcentaje de utilización.
-- Integración. Capaz de integrarse con 7 repositorios frente a 3 de Codebeat y Code Climate.
+- Integración. Capaz de integrarse con los 3 repositorios
 - Características.  3 características. Igual número que Code Climate. Muy por debajo se queda Codebeat con una única.
 - Configuración. Permitido al igual que Code Climate y a diferencia de Codebeat
 
