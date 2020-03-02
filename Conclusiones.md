@@ -56,15 +56,5 @@ esta categoría  (Codacy - 30 lenguajes) y con una gran ventaja sobre el siguien
 - Se integra con los repositorios online más importantes (Github y Bitbucket) así como con Azure Repos.
 - No permite exportación de informes si bien ofrece la posibilidad de acceder a los datos "en bruto" a través de API 
 - Ofrece gráficos que permiten identificar de un vistazo los puntos más conflictivos del código así como la evolución de valores de las distintas métricas.
-
-
-### Conclusiones sobre Sonarqube:
-SonarQube (conocido anteriormente como Sonar​) es una plataforma para evaluar código fuente. Es software libre y usa diversas herramientas de análisis estático de código fuente como Checkstyle, PMD o FindBugs para obtener métricas que pueden ayudar a mejorar la calidad del código de un programa.
- 
-Entre sus funciones están la de dar métricas acerca de código duplicado, pruebas unitarias, cobertura del código, potenciales errores o estándares. Inicialmente, la herramienta estaba pensada para Java pero acepta extensiones para otros lenguajes. En nuestro caso, lo estamos usando para analizar proyectos desarrollados en Symfony. Además, se integra correctamente con herramientas de integración continua como Jenkins, por lo que podemos automatizar este análisis cada vez que un desarrollador sube código.
-
-El análisis estático del código es el proceso de evaluar el software sin ejecutarlo. La idea de este análisis es que teniendo como entrada nuestro código fuente, podamos obtener información y métricas que nos permita mejorar la base de código detectando errores típicos de programación, bugs, code smells, etc. Esta herramienta nos hará sugerencias sobre que partes del código son mejorables. 
-
-Podemos resolver defectos como: duplicidad de código, problemas de diseño, detección de vulnerabilidades, y monitorización de cobretura.
-
-En conclusión, es una herramienta muy potente y que con poco esfuerzo obtenemos buenos resultados de calidad de los proyectos y para un futuro mantenimiento.
+- Podemos resolver defectos como: duplicidad de código, problemas de diseño, detección de vulnerabilidades, y monitorización de cobertura.
+- Se integra correctamente con herramientas de integración continua como Jenkins, por lo que podemos automatizar este análisis cada vez que un desarrollador sube código.
