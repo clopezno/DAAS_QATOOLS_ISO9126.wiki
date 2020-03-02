@@ -1,5 +1,5 @@
 
-| Nombre medida        | Lenguaje de programación |
+| Nombre medida        | Número de lenguajes de programación |
 |----------------------|--------------------------|
 | Propósito            | Saber la capacidad de la herramienta de medición de código para poder evaluar un proyecto desarrollado en cualquier lenguaje de programación                        |
 | Método de aplicación | Contar el número de lenguajes de programación aceptados|
@@ -11,7 +11,7 @@
 
 
 
-| Nombre medida        | Integración con repositorios de gestión de proyectos (Github, Bitbucket, GitLab) |
+| Nombre medida        | Número de repositorios de gestión de proyectos soportados |
 |----------------------|----------------------------------------------------------------------------------|
 | Propósito            | Saber la capacidad de la herramienta de medición de código para poderse integrar en cualquier repositorio de gestión de proyectos                                                                                 |
 | Método de aplicación | Contar el número de repositorios aceptados por la herramienta y comparar con el mayor número de repositorios aceptados del conjunto de todas las herramientas |
@@ -22,7 +22,7 @@
 | Fuente de medición   | Información oficial de la herramienta de medición                       |
 
 
-| Nombre medida        | Tipo de servicio en que se utiliza |
+| Nombre medida        | Modelo de servicio |
 |----------------------|---------------------------------- |
 | Propósito            | Conocer el tipo de ejecución de la aplicación |
 | Método de aplicación | Contar cuántos tipos de ejecución tiene la herramienta y comparar con el número total de métodos disponibles |
