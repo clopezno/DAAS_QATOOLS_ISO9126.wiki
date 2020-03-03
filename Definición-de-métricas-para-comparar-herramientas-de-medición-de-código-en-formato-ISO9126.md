@@ -14,11 +14,11 @@
 | Nombre medida        | Número de repositorios de gestión de proyectos soportados |
 |----------------------|----------------------------------------------------------------------------------|
 | Propósito            | ¿Cuántos repositorios de gestión de proyectos soporta la herramienta?                                                                        |
-| Método de aplicación | Contar el número de repositorios aceptados por la herramienta y comparar con el mayor número de repositorios aceptados del conjunto de todas las herramientas |
-| Medición fórmula     | X = A/B. Siendo A = número de repositorios en los que se puede integrar la herramienta a evaluar  y B = mayor número de repositorios aceptados del conjunto de todas las herramientas                                                                                 |
-| Interpretación       | 0 <= X <=1.  Mejor cuanto más cerca a 1                          |
+| Método de aplicación | Contar el número de repositorios aceptados por la herramienta|
+| Medición fórmula     | X = número de repositorios en los que se puede integrar la herramienta a evaluar                                              |
+| Interpretación       | 0 <= X.  Mejores valores mayores.                       |
 | Tipo escala          | Ratio|
-| Tipo medida          | X = count/count A = count B = count                          |
+| Tipo medida          | X = count                         |
 | Fuente de medición   | Información oficial de la herramienta de medición                       |
 
 
@@ -36,11 +36,11 @@
 | Nombre medida        | Cantidad de métricas(Lines of Code, Bugs Vulnerabilities, Code Smell, Coverage, Duplications) |
 |----------------------|-----------------------------------------------------------------------------------------------|
 | Propósito            | ¿Cuántas métricas de calidad de código fuente proporciona la herramienta?
-| Método de aplicación | Contar el número de métricas que aporta la herramienta y comparar con el mayor número de métricas del conjunto de herramientas evaluadas | 
-| Medición fórmula     | X = A/B. Siendo A = número de métricas informadas por la herramienta a evaluar y B = mayor número de métricas del conjunto de herramientas evaluadas                                                                                              |
-| Interpretación       | 0 <= X <=1. Mejor cuanto más cerca a 1                                                                                              |
+| Método de aplicación | Contar el número de métricas que aporta la herramienta | 
+| Medición fórmula     | X = número de métricas informadas por la herramienta a evaluar                                                                                      |
+| Interpretación       | 0 < X. Mejores valores mayores.                                                                                             |
 | Tipo escala          | Ratio                                                                                               |
-| Tipo medida          | X = count/count A = count B = count                                                                                              |
+| Tipo medida          | X = count                                                                                            |
 | Fuente de medición   | Evaluación manual de la herramienta                                                                                               |
 
 
@@ -48,10 +48,10 @@
 |----------------------|------------------------------------------------------------------------|
 | Propósito            | ¿Cuántas características de calidad del software según ISO 9126 soporta la herramienta?
 | Método de aplicación |  Contar el número de características que aporta la herramienta y comparar con el mayor número de características del conjunto de herramientas evaluadas |
-| Medición fórmula     | X = A/B. Siendo A = número de características informadas por la herramienta a evaluar y B = mayor número de características del conjunto de herramientas evaluadas                                                                       |
-| Interpretación       | 0 <= X <=1. Mejor cuanto más cerca a 1                                                                       |
+| Medición fórmula     | X = número de características informadas por la herramienta a evaluar                                                                      |
+| Interpretación       | 0 <= X . Mejores valores mayores.                                                                    |
 | Tipo escala          | Ratio                                                                       |
-| Tipo medida          | X = count/count A = count B = count                                                                          |
+| Tipo medida          | X = count                                                                          |
 | Fuente de medición   | Evaluación manual de la herramienta                                                                       |
 
 
@@ -80,9 +80,9 @@
 | Nombre medida        | Número indicadores gráficos con los que trabaja |
 |----------------------|-------------------------------------------------|
 | Propósito            | ¿De cuántos indicadores gráficos dispone cada herramienta? |
-| Método de aplicación | Contar el número de gráficos que aporta la herramienta y comparar con el mayor número de gráficos del conjunto de todas las herramientas |
-| Medición fórmula     | X = A/B. Siendo A = número de gráficos diferentes que ofrece la herramienta a evaluar y B = mayor número de gráficos del conjunto de todas las herramientas                                                                                 |
-| Interpretación       | 0 <= X <=1.  Mejor cuanto más cerca a 1                          |
+| Método de aplicación | Contar el número de gráficos que aporta la herramienta|
+| Medición fórmula     | X = número de gráficos diferentes que ofrece la herramienta a evaluar                                                                                 |
+| Interpretación       | 0 <= X.  Mejores valores mayores                    |
 | Tipo escala          | Ratio |
-| Tipo medida          | X = count/count A = count B = count                          |
+| Tipo medida          | X = count                        |
 | Fuente de medición   | Información oficial de la herramienta de medición                        |
