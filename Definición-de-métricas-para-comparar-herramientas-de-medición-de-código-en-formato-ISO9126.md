@@ -47,7 +47,7 @@
 | Nombre medida        | Número de características  (Reliability, Security, Maintainability...) |
 |----------------------|------------------------------------------------------------------------|
 | Propósito            | ¿Cuántas características de calidad del software según ISO 9126 soporta la herramienta?
-| Método de aplicación |  Contar el número de características que aporta la herramienta y comparar con el mayor número de características del conjunto de herramientas evaluadas |
+| Método de aplicación |  Contar el número de características que aporta la herramienta. |
 | Medición fórmula     | X = número de características informadas por la herramienta a evaluar                                                                      |
 | Interpretación       | 0 <= X . Mejores valores mayores.                                                                    |
 | Tipo escala          | Ratio                                                                       |
