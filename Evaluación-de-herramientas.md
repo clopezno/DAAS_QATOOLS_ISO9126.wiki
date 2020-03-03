@@ -6,5 +6,5 @@
 | #Características    | 3 | 1 | 3 | 7 |
 | #Configuración      | Verdadero | Falso | Verdadero | Verdadero | 
 | Exportación         | Falso | Verdadero | Falso | Falso |
-| #Gráficos           | 3 | 1 / | 5| 5 | 
-| Tipo ejecución    |On cloud| On cloud | On cloud | Ambos | 
+| #Gráficos           | 3 | 1 | 5| 5 | 
+| Modelo de Servicio    |On cloud| On cloud | On cloud | Ambos | 
