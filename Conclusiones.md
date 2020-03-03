@@ -1,4 +1,37 @@
-En la tabla de evaluación de las herramientas de medida se observa que la aplicación xxx trabaja con más lenguajes de programación que el resto pero ... 
+Una vez definidas las medidas sobre la calidad del producto software, es necesario indicar que no son suficientes para valorar la adecuación de las herramientas a cualquier proyecto software, dado que no todos tendrán las mismas necesidades y/o requisitos. Es por tanto necesario establecer un contexto para realizar una evaluación objetiva. En nuestro caso supondremos el siguiente escenario hipotético:
+- Proyecto de desarrollo en Java sobre repositorio github. Dado que está cerrada la elección de entorno de desarrollo, el soporte de otros lenguajes o repositorios es interesante pero no crítico.
+- El proyecto va a ser sometido a diferentes auditorías de calidad y seguridad, por lo que se prefieren sistemas que se adhieran lo más posible a los estándares de la industria y que dispongan de todas aquellas características que permitan efectuar un seguimiento detallado y realizar análisis e informes de calidad.
+- Es preferible la ejecución local del proceso de revisión de código, aunque pordría valorarse soluciónes en la nube.
+
+Con este escenario establecido, podemos cuantificar o ponderar las diferentes medidas para obtener un indicador final de adecuación de cada herramienta a nuestro proyecto, que llamaremos I. Estos criterios son en nuestro caso más o menos arbitrarios y en un escenario real habría que acordarlo con las diferentes partes implicadas.
+
+|     Medida          | I          |
+|---------------------|------------|
+| Lenguaje            | X*0.1| 
+| Integración         | X*1|
+| #Métricas de código | X*10| 
+| #Características    | X*20|
+| #Configuración      | Verdadero: 50, Falso: 0| 
+| Exportación         | Verdadero: 200, Falso: 0|
+| #Gráficos           | X*5| 
+| Modelo de Servicio  | Cloud:0, Local:50, Ambos:50| 
+
+Informados estos criterios, podemos entonces proceder a valorar objetivamente la adecuación de las diferentes herramientas:
+
+|        Medida       | I(Codacy) | I(Codebeat) | I(Code Climate) | I(SonarQube) |
+|---------------------|--------|----------|--------------|-----------|
+| Lenguaje            |3   |1  |1  |2.3 | 
+| Integración         |3   |3  |3  |3   | 
+| #Métricas de código |30  |30 |40 |40  | 
+| #Características    |60  |20 |60 |140 | 
+| #Configuración      |50  |0  |50 |50  | 
+| Exportación         |0   |200|0  |0   | 
+| #Gráficos           |15  |5  |25 |25  | 
+| Modelo de Servicio  |0   |0  |0  |50  | 
+||||||
+| __Total__               |__161__ |__259__|__179__|__310__|
+
+Por tanto en nuestro caso la elección sería Sonar Qube. La justificación se encuentra implícita en la propia definición de la métrica compuesta I, lo que convierte la elección en auditable. No obstante, es necesario indicar que el empleo de este tipo de métricas agregadas descarta gran cantidad de información, que no debe dejarse de lado sino formar parte de una segunda fase de análisis.
 
 ### Conclusiones sobre Codebeat: 
 La elección se ha basado en la posibilidad de comparación con otra de las herramientas que se ha planteado (Codacy), que ya he utilizado.
