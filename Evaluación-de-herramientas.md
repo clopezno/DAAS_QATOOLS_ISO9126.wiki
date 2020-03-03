@@ -1,6 +1,10 @@
 |                     | Codacy | Codebeat | Code Climate | SonarQube |
 |---------------------|--------|----------|--------------|-----------|
-| Lenguaje            | 30 | 10 | 10 | 23 | 
+| Lenguaje            | ![](https://placehold.it/12/6ff74a/000000?text=+) Prueba30 | ![](https://placehold.it/12/f7644a/000000?text=+) Prueba
+10 | ![](https://placehold.it/12/f7644a/000000?text=+) Prueba
+10 | ![](https://placehold.it/12/acf74a/000000?text=+) Prueba
+
+23 | 
 | Integración         | 3  | 3  | 3  | 3  |
 | #Métricas de código | 3 | 3  | 4 | 4 | 
 | #Características    | 3 | 1 | 3 | 7 |
