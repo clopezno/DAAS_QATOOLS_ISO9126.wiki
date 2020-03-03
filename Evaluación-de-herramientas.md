@@ -2,9 +2,9 @@
 |---------------------|--------|----------|--------------|-----------|
 | Lenguaje            | ![](https://placehold.it/12/6ff74a/000000?text=+) 30 | ![](https://placehold.it/12/f7644a/000000?text=+) 10 | ![](https://placehold.it/12/f7644a/000000?text=+) 10 | ![](https://placehold.it/12/acf74a/000000?text=+) 23 | 
 | Integración         | ![](https://placehold.it/12/6ff74a/000000?text=+) 3  | ![](https://placehold.it/12/6ff74a/000000?text=+) 3  | ![](https://placehold.it/12/6ff74a/000000?text=+) 3  | ![](https://placehold.it/12/6ff74a/000000?text=+) 3  |
-| #Métricas de código | 3 | 3  | 4 | 4 | 
-| #Características    | 3 | 1 | 3 | 7 |
-| #Configuración      | Verdadero | Falso | Verdadero | Verdadero | 
-| Exportación         | Falso | Verdadero | Falso | Falso |
-| #Gráficos           | 3 | 1 | 5| 5 | 
-| Modelo de Servicio    |On cloud| On cloud | On cloud | Ambos | 
+| #Métricas de código | ![](https://placehold.it/12/f7644a/000000?text=+) 3 | ![](https://placehold.it/12/f7644a/000000?text=+) 3  | ![](https://placehold.it/12/6ff74a/000000?text=+) 4 | ![](https://placehold.it/12/6ff74a/000000?text=+) 4 | 
+| #Características    | ![](https://placehold.it/12/f1f74a/000000?text=+) 3 | ![](https://placehold.it/12/f7644a/000000?text=+) 1 | ![](https://placehold.it/12/f1f74a/000000?text=+) 3 | ![](https://placehold.it/12/6ff74a/000000?text=+) 7 |
+| #Configuración      | ![](https://placehold.it/12/6ff74a/000000?text=+) Verdadero | ![](https://placehold.it/12/f7644a/000000?text=+) Falso | ![](https://placehold.it/12/6ff74a/000000?text=+) Verdadero | ![](https://placehold.it/12/6ff74a/000000?text=+) Verdadero | 
+| Exportación         | ![](https://placehold.it/12/f7644a/000000?text=+) Falso | ![](https://placehold.it/12/6ff74a/000000?text=+) Verdadero |![](https://placehold.it/12/f7644a/000000?text=+) Falso | ![](https://placehold.it/12/f7644a/000000?text=+) Falso |
+| #Gráficos           | ![](https://placehold.it/12/f1f74a/000000?text=+) 3 | ![](https://placehold.it/12/f7644a/000000?text=+) 1 | ![](https://placehold.it/12/6ff74a/000000?text=+) 5| ![](https://placehold.it/12/6ff74a/000000?text=+) 5 | 
+| Modelo de Servicio    |![](https://placehold.it/12/f7644a/000000?text=+) On cloud| ![](https://placehold.it/12/f7644a/000000?text=+) On cloud | ![](https://placehold.it/12/f7644a/000000?text=+) On cloud | ![](https://placehold.it/12/6ff74a/000000?text=+) Ambos | 
