@@ -1,8 +1,8 @@
 |                     | Codacy | Codebeat | Code Climate | SonarQube |
 |---------------------|--------|----------|--------------|-----------|
-| Lenguaje            | ![](https://placehold.it/12/6ff74a/000000?text=+) Prueba30 | ![](https://placehold.it/12/f7644a/000000?text=+) Prueba
-10 | ![](https://placehold.it/12/f7644a/000000?text=+) Prueba
-10 | ![](https://placehold.it/12/acf74a/000000?text=+) Prueba
+| Lenguaje            | ![](https://placehold.it/12/6ff74a/000000?text=+) 30 | ![](https://placehold.it/12/f7644a/000000?text=+)
+10 | ![](https://placehold.it/12/f7644a/000000?text=+)
+10 | ![](https://placehold.it/12/acf74a/000000?text=+)
 
 23 | 
 | Integración         | 3  | 3  | 3  | 3  |
