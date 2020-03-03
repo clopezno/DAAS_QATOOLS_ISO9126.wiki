@@ -25,7 +25,7 @@
 | Nombre medida        | Modelo de servicio |
 |----------------------|---------------------------------- |
 | Propósito            | ¿Sobre qué modelo de computación se presta el servicio proporcionado por la herramienta? |
-| Método de aplicación | Contar cuántos tipos de ejecución tiene la herramienta y comparar con el número total de métodos disponibles |
+| Método de aplicación | Comprobar si la herramienta se presta en modo Cloud, Escritorio o si soporta ambas opciones. |
 | Medición fórmula     | Cloud / Aplicación escritorio |
 | Interpretación       | Mejor si emplea ambos métodos |
 | Tipo escala          | Nominal |
