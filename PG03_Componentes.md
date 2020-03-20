@@ -12,6 +12,6 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | ...              | Editores musicales                                   |              |
 | Carolina Colina  | Juegos didácticos, cubos de ruby, sudoku             | 6.223        |
 |                  | Utilidades de seguridad, encriptación, firma digital |              |
-|                  | ....                                                 |              |
+| Daniel Setó      | Analizadores de código fuente Java                   | ~ 20.000             |
 |                  |                                                      |              |
 |                  |                                                      |              |
