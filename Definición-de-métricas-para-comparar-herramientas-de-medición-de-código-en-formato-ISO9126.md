@@ -11,17 +11,6 @@
 
 
 
-| Nombre medida        | Número de repositorios de gestión de proyectos soportados |
-|----------------------|----------------------------------------------------------------------------------|
-| Propósito            | ¿Cuántos repositorios de gestión de proyectos soporta la herramienta?                                                                        |
-| Método de aplicación | Contar el número de repositorios aceptados por la herramienta|
-| Medición fórmula     | X = número de repositorios en los que se puede integrar la herramienta a evaluar                                              |
-| Interpretación       | 0 <= X.  Mejores valores mayores.                       |
-| Tipo escala          | Ratio|
-| Tipo medida          | X = count                         |
-| Fuente de medición   | Información oficial de la herramienta de medición                       |
-
-
 | Nombre medida        | Modelo de servicio |
 |----------------------|---------------------------------- |
 | Propósito            | ¿Sobre qué modelo de computación se presta el servicio proporcionado por la herramienta? |
@@ -86,3 +75,14 @@
 | Tipo escala          | Ratio |
 | Tipo medida          | X = count                        |
 | Fuente de medición   | Información oficial de la herramienta de medición                        |
+
+
+| Nombre medida        | Número de repositorios de gestión de proyectos soportados |
+|----------------------|----------------------------------------------------------------------------------|
+| Propósito            | ¿Cuántos repositorios de gestión de proyectos soporta la herramienta?                                                                        |
+| Método de aplicación | Contar el número de repositorios aceptados por la herramienta|
+| Medición fórmula     | X = número de repositorios en los que se puede integrar la herramienta a evaluar                                              |
+| Interpretación       | 0 <= X.  Mejores valores mayores.                       |
+| Tipo escala          | Ratio|
+| Tipo medida          | X = count                         |
+| Fuente de medición   | Información oficial de la herramienta de medición                       |
