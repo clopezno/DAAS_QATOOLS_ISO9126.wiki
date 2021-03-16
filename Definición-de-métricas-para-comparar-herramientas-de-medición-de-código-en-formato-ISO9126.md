@@ -10,16 +10,15 @@
 | Fuente de medición   | Información oficial de la herramienta de medición                        |
 
 
-
-| Nombre medida        | Modelo de servicio |
-|----------------------|---------------------------------- |
-| Propósito            | ¿Sobre qué modelo de computación se presta el servicio proporcionado por la herramienta? |
-| Método de aplicación | Comprobar si la herramienta se presta en modo Cloud, Escritorio o si soporta ambas opciones. |
-| Medición fórmula     | Cloud / Aplicación escritorio |
-| Interpretación       | Mejor si emplea ambos métodos |
-| Tipo escala          | Nominal |
-| Tipo medida          | 3 valores: Cloud, Escritorio, ambos |
-| Fuente de medición   | Información de cada herramienta |
+| Nombre medida        | Número de repositorios de gestión de proyectos soportados |
+|----------------------|----------------------------------------------------------------------------------|
+| Propósito            | ¿Cuántos repositorios de gestión de proyectos soporta la herramienta?                                                                        |
+| Método de aplicación | Contar el número de repositorios aceptados por la herramienta|
+| Medición fórmula     | X = número de repositorios en los que se puede integrar la herramienta a evaluar                                              |
+| Interpretación       | 0 <= X.  Mejores valores mayores.                       |
+| Tipo escala          | Ratio|
+| Tipo medida          | X = count                         |
+| Fuente de medición   | Información oficial de la herramienta de medición                       |
 
 
 | Nombre medida        | Cantidad de métricas(Lines of Code, Bugs Vulnerabilities, Code Smell, Coverage, Duplications) |
@@ -77,12 +76,12 @@
 | Fuente de medición   | Información oficial de la herramienta de medición                        |
 
 
-| Nombre medida        | Número de repositorios de gestión de proyectos soportados |
-|----------------------|----------------------------------------------------------------------------------|
-| Propósito            | ¿Cuántos repositorios de gestión de proyectos soporta la herramienta?                                                                        |
-| Método de aplicación | Contar el número de repositorios aceptados por la herramienta|
-| Medición fórmula     | X = número de repositorios en los que se puede integrar la herramienta a evaluar                                              |
-| Interpretación       | 0 <= X.  Mejores valores mayores.                       |
-| Tipo escala          | Ratio|
-| Tipo medida          | X = count                         |
-| Fuente de medición   | Información oficial de la herramienta de medición                       |
+| Nombre medida        | Modelo de servicio |
+|----------------------|---------------------------------- |
+| Propósito            | ¿Sobre qué modelo de computación se presta el servicio proporcionado por la herramienta? |
+| Método de aplicación | Comprobar si la herramienta se presta en modo Cloud, Escritorio o si soporta ambas opciones. |
+| Medición fórmula     | Cloud / Aplicación escritorio |
+| Interpretación       | Mejor si emplea ambos métodos |
+| Tipo escala          | Nominal |
+| Tipo medida          | 3 valores: Cloud, Escritorio, ambos |
+| Fuente de medición   | Información de cada herramienta |
