@@ -1,7 +1,7 @@
 |                     | Codacy | Codebeat | Code Climate | SonarQube |
 |---------------------|--------|----------|--------------|-----------|
 | Lenguaje            | ![](https://placehold.it/12/6ff74a/000000?text=+) 36 | ![](https://placehold.it/12/f7644a/000000?text=+) 15 | ![](https://placehold.it/12/f7644a/000000?text=+) 11 | ![](https://placehold.it/12/acf74a/000000?text=+) 27 | 
-| Integración         | ![](https://placehold.it/12/6ff74a/000000?text=+) 3  | ![](https://placehold.it/12/6ff74a/000000?text=+) 3  | ![](https://placehold.it/12/6ff74a/000000?text=+) 3  | ![](https://placehold.it/12/6ff74a/000000?text=+) 3  |
+| Integración         | ![](https://placehold.it/12/6ff74a/000000?text=+) 6  | ![](https://placehold.it/12/6ff74a/000000?text=+) 5  | ![](https://placehold.it/12/6ff74a/000000?text=+) 5  | ![](https://placehold.it/12/6ff74a/000000?text=+) 5  |
 | #Métricas de código | ![](https://placehold.it/12/f7644a/000000?text=+) 3 | ![](https://placehold.it/12/f7644a/000000?text=+) 3  | ![](https://placehold.it/12/6ff74a/000000?text=+) 4 | ![](https://placehold.it/12/6ff74a/000000?text=+) 4 | 
 | #Características    | ![](https://placehold.it/12/f1f74a/000000?text=+) 3 | ![](https://placehold.it/12/f7644a/000000?text=+) 1 | ![](https://placehold.it/12/f1f74a/000000?text=+) 3 | ![](https://placehold.it/12/6ff74a/000000?text=+) 7 |
 | #Configuración      | ![](https://placehold.it/12/6ff74a/000000?text=+) Verdadero | ![](https://placehold.it/12/f7644a/000000?text=+) Falso | ![](https://placehold.it/12/6ff74a/000000?text=+) Verdadero | ![](https://placehold.it/12/6ff74a/000000?text=+) Verdadero | 
