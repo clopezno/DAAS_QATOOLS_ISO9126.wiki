@@ -20,8 +20,8 @@ Informados estos criterios, podemos entonces proceder a valorar objetivamente la
 
 |        Medida       | I(Codacy) | I(Codebeat) | I(Code Climate) | I(SonarQube) |
 |---------------------|--------|----------|--------------|-----------|
-| Lenguaje            |3   |1  |1  |2.3 | 
-| Integración         |3   |3  |3  |3   | 
+| Lenguaje            |3.6 |1.5|1.1|2.7 | 
+| Integración         |6   |5  |5  |5   | 
 | #Métricas de código |30  |30 |40 |40  | 
 | #Características    |60  |20 |60 |140 | 
 | #Configuración      |50  |0  |50 |50  | 
@@ -29,9 +29,10 @@ Informados estos criterios, podemos entonces proceder a valorar objetivamente la
 | #Gráficos           |15  |5  |25 |25  | 
 | Modelo de Servicio  |0   |0  |0  |50  | 
 ||||||
-| __Total__               |__161__ |__259__|__179__|__310__|
+| __Total__               |__164.6__ |__261.5__|__181.1__|__312.7__|
 
 Por tanto en nuestro caso la elección sería Sonar Qube. La justificación se encuentra implícita en la propia definición de la métrica compuesta I, lo que convierte la elección en auditable. No obstante, es necesario indicar que el empleo de este tipo de métricas agregadas descarta gran cantidad de información, que no debe dejarse de lado sino formar parte de una segunda fase de análisis.
+Faltaría añadir la baremación del tiempo de carga y el badge, ya que al faltar su medición en 3 herramientas no se ha tomado en cuenta.
 
 ### Conclusiones sobre Codebeat: 
 La elección se ha basado en la posibilidad de comparación con otra de las herramientas que se ha planteado (Codacy), que ya he utilizado.
