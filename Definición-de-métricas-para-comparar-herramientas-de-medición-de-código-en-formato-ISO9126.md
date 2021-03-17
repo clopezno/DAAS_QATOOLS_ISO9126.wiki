@@ -96,3 +96,14 @@
 | Tipo escala          | Segundos |
 | Tipo medida          | X = tiempo |
 | Fuente de medición   | Proyecto base para medida de tiempo: https://github.com/aav0038/poolobject |
+
+
+| Nombre medida        | Badge para el repositorio |
+|----------------------|---------------------------------- |
+| Propósito            | ¿Genera un badge personalizado para nuestro repositorio? |
+| Método de aplicación | Comprobar si la herramienta nos genera un badge. |
+| Medición fórmula     | X = Verdadero o Falso. |
+| Interpretación       | X = Verdadero, si tiene badge - X = Falso, si no lo tiene |
+| Tipo escala          | 2 Valores: Verdadero y Falso.|
+| Tipo medida          | Nominal |
+| Fuente de medición   | Información de cada una de las herramientas. |
