@@ -63,10 +63,11 @@ Codacy es una herramienta de análisis de código y calidad sencilla de utilizar
 Fijándonos en la tabla de evaluación podemos destacar las siguientes virtudes y defectos (comparándola a las otras dos herramientas que están incluidas a la hora de redactar estas conclusiones).
 
 #### Virtudes:
-- Gran número de lenguajes de programación que permite evaluar. Codacy es capaz de evaluar 30 lenguajes de programación frente a los 10 de Codebeat y Code Climate. Esta característica adquiere una mayor importancia si el lenguaje elegido para el desarrollo de la aplicación a controlar sólo está incluido en Codacy. Pero también puede desvirtuar la valoración, ya que habría que analizar para cada lenguaje el porcentaje de utilización que tiene en el mundo de la programación. Sería posible que con los 10 programas que analiza Codebeat y Code Climate se llegase al 99% de los lenguajes y que Codacy no incluyese alguno de los lenguajes importantes. Por eso, se debería modificar o ampliar esta métrica, incluyendo de alguna forma los lenguajes en concreto y su porcentaje de utilización.
+- Gran número de lenguajes de programación que permite evaluar. Codacy es capaz de evaluar 36 lenguajes de programación frente a los 27 de SonarQube. Esta característica adquiere una mayor importancia si el lenguaje elegido para el desarrollo de la aplicación a controlar sólo está incluido en Codacy. Pero también puede desvirtuar la valoración, ya que habría que analizar para cada lenguaje el porcentaje de utilización que tiene en el mundo de la programación. Sería posible que con los 10 programas que analiza Codebeat y Code Climate se llegase al 99% de los lenguajes y que Codacy no incluyese alguno de los lenguajes importantes. Por eso, se debería modificar o ampliar esta métrica, incluyendo de alguna forma los lenguajes en concreto y su porcentaje de utilización.
 - Integración. Capaz de integrarse con los 3 repositorios
 - Características.  3 características. Igual número que Code Climate. Muy por debajo se queda Codebeat con una única.
 - Configuración. Permitido al igual que Code Climate y a diferencia de Codebeat
+- Badge. Aporta un badge que podemos añadir a nuestro repositorio.
 
 #### Defectos:
 - Exportación. No se permite exportar resultados. A diferencia de Codebeat que sí que se permite.
@@ -76,6 +77,7 @@ Por eso, podemos asegurar que, comparándola con Codebeat y Code Climate en la t
 Está por encima en lenguajes, integración.
 Tiene el valor más alto, junto otras, en características y configuración.
 Tan sólo está ligeramente por debajo al resto en métricas de código y gráficos.
+Se tiene que comprobar para las otras herramientas si disponen de badge y de su tiempo de carga para poder valorar estos criterios.
 
 ### Conclusiones sobre Sonarqube:
 
