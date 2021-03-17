@@ -85,3 +85,14 @@
 | Tipo escala          | Nominal |
 | Tipo medida          | 3 valores: Cloud, Escritorio, ambos |
 | Fuente de medición   | Información de cada herramienta |
+
+
+| Nombre medida        | Tiempo de carga de proyecto |
+|----------------------|---------------------------------- |
+| Propósito            | ¿Cuánto tarda en cargar un proyecto? |
+| Método de aplicación | Cronometrar el tiempo que tarda en cargar un proyecto. |
+| Medición fórmula     | X = A. Siendo A = tiempo transcurrido para el análisis del proyecto |
+| Interpretación       | Mejor cuanto menor sea el tiempo de ejecución |
+| Tipo escala          | Segundos |
+| Tipo medida          | X = tiempo |
+| Fuente de medición   | Proyecto base para medida de tiempo: https://github.com/aav0038/poolobject |
