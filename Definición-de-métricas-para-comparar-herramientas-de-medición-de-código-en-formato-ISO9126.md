@@ -98,17 +98,6 @@
 | Fuente de medición   | Proyecto base para medida de tiempo: https://github.com/aav0038/poolobject |
 
 
-| Nombre medida        | XXXXXX |
-|----------------------|---------------------------------- |
-| Propósito            |  |
-| Método de aplicación |  |
-| Medición fórmula     |  |
-| Interpretación       |  |
-| Tipo escala          |  |
-| Tipo medida          |  |
-| Fuente de medición   |  |
-
-
 | Nombre medida        | Badge para el repositorio |
 |----------------------|---------------------------------- |
 | Propósito            | ¿Genera un badge personalizado para nuestro repositorio? |
@@ -118,3 +107,14 @@
 | Tipo escala          | Nominal |
 | Tipo medida          | 2 Valores: Verdadero y Falso. |
 | Fuente de medición   | Información de cada una de las herramientas. |
+
+
+| Nombre medida        | Métodos de autenticación de usuarios |
+|----------------------|---------------------------------- |
+| Propósito            | ¿De cuántos métodos de autenticación dispone la herramienta? |
+| Método de aplicación | Contar el número de métodos de autenticación que provee la herramienta. |
+| Medición fórmula     | X = número de métodos de autenticación aceptados en la herramienta a evaluar. |
+| Interpretación       | 0 <= X. Mejor cuanto mayor. |
+| Tipo escala          | Ratio |
+| Tipo medida          | X = count |
+| Fuente de medición   | Páginas de la documentación de cada herramienta. |
