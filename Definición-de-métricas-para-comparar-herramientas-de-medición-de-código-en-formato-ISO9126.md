@@ -98,6 +98,17 @@
 | Fuente de medición   | Proyecto base para medida de tiempo: https://github.com/aav0038/poolobject |
 
 
+| Nombre medida        | XXXXXX |
+|----------------------|---------------------------------- |
+| Propósito            |  |
+| Método de aplicación |  |
+| Medición fórmula     |  |
+| Interpretación       |  |
+| Tipo escala          |  |
+| Tipo medida          |  |
+| Fuente de medición   |  |
+
+
 | Nombre medida        | Badge para el repositorio |
 |----------------------|---------------------------------- |
 | Propósito            | ¿Genera un badge personalizado para nuestro repositorio? |
