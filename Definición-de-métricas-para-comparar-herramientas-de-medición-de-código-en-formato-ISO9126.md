@@ -87,14 +87,14 @@
 | Fuente de medición   | Información de cada herramienta |
 
 
-| Nombre medida        | Tiempo de carga de proyecto |
+| Nombre medida        | Tiempo de evaluación de calidad del benchmark |
 |----------------------|---------------------------------- |
-| Propósito            | ¿Cuánto tarda en cargar un proyecto? |
-| Método de aplicación | Cronometrar el tiempo que tarda en cargar un proyecto. |
-| Medición fórmula     | X = A. Siendo A = tiempo transcurrido para el análisis del proyecto |
-| Interpretación       | Mejor cuanto menor sea el tiempo de ejecución |
-| Tipo escala          | Segundos |
-| Tipo medida          | X = tiempo |
+| Propósito            | ¿Cuánto tarda el benchmark en evaluar la calidad del proyecto? |
+| Método de aplicación | Cronometrar el tiempo que tarda en evaluar un proyecto. |
+| Medición fórmula     | X = A. Siendo A = tiempo transcurrido para el benchmark |
+| Interpretación       | 0 <= X Cuanto pequeño mejor Mejor cuanto menor |
+| Tipo escala          | Intervalo |
+| Tipo medida          | Time X = count (segundos) |
 | Fuente de medición   | Proyecto base para medida de tiempo: https://github.com/aav0038/poolobject |
 
 
@@ -104,6 +104,6 @@
 | Método de aplicación | Comprobar si la herramienta nos genera un badge. |
 | Medición fórmula     | X = Verdadero o Falso. |
 | Interpretación       | X = Verdadero, si tiene badge - X = Falso, si no lo tiene |
-| Tipo escala          | 2 Valores: Verdadero y Falso.|
-| Tipo medida          | Nominal |
+| Tipo escala          | Nominal |
+| Tipo medida          | 2 Valores: Verdadero y Falso. |
 | Fuente de medición   | Información de cada una de las herramientas. |
