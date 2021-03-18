@@ -2,6 +2,8 @@ Una vez definidas las medidas sobre la calidad del producto software, es necesar
 - Proyecto de desarrollo en Java sobre repositorio github. Dado que está cerrada la elección de entorno de desarrollo, el soporte de otros lenguajes o repositorios es interesante pero no crítico.
 - El proyecto va a ser sometido a diferentes auditorías de calidad y seguridad, por lo que se prefieren sistemas que se adhieran lo más posible a los estándares de la industria y que dispongan de todas aquellas características que permitan efectuar un seguimiento detallado y realizar análisis e informes de calidad.
 - Es preferible la ejecución local del proceso de revisión de código, aunque pordría valorarse soluciónes en la nube.
+- El tiempo de evaluación de calidad del benchmark no será un factor determinante, aunque si lo tendremos en cuenta. Tras el análisis de la medida para las distintas herramientas, podríamos entrar a valorar si hay algún valor mucho más elevado que el resto, y tras determinar el número de veces que se va a ejecutar este benchmark, en caso de que sea un número considerable, añadir una penalización extra.
+- Se valora favorablemente la generación de un badge para añadir a nuestro repositorio.
 
 Con este escenario establecido, podemos cuantificar o ponderar las diferentes medidas para obtener un indicador final de adecuación de cada herramienta a nuestro proyecto, que llamaremos I. Estos criterios son en nuestro caso más o menos arbitrarios y en un escenario real habría que acordarlo con las diferentes partes implicadas.
 
@@ -15,6 +17,8 @@ Con este escenario establecido, podemos cuantificar o ponderar las diferentes me
 | Exportación         | Verdadero: 200, Falso: 0|
 | #Gráficos           | X*5| 
 | Modelo de Servicio  | Cloud:0, Local:50, Ambos:50| 
+| T. eval. benchmark  | -(X*0,1)| 
+| Badge               | Verdadero: 20, Falso: 0| 
 
 Informados estos criterios, podemos entonces proceder a valorar objetivamente la adecuación de las diferentes herramientas:
 
@@ -28,8 +32,10 @@ Informados estos criterios, podemos entonces proceder a valorar objetivamente la
 | Exportación         |0   |200|0  |0   | 
 | #Gráficos           |15  |5  |25 |25  | 
 | Modelo de Servicio  |0   |0  |0  |50  | 
+| T. eval. benchmark  |-6  |?  |?  |?   | 
+| Badge               |20  |?  |?  |?   | 
 ||||||
-| __Total__               |__164.6__ |__261.5__|__181.1__|__312.7__|
+| __Total__               |__180.6__ |__261.5__|__181.1__|__312.7__|
 
 Por tanto en nuestro caso la elección sería Sonar Qube. La justificación se encuentra implícita en la propia definición de la métrica compuesta I, lo que convierte la elección en auditable. No obstante, es necesario indicar que el empleo de este tipo de métricas agregadas descarta gran cantidad de información, que no debe dejarse de lado sino formar parte de una segunda fase de análisis.
 Faltaría añadir la baremación del tiempo de carga y el badge, ya que al faltar su medición en 3 herramientas no se ha tomado en cuenta.
