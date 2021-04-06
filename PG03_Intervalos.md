@@ -53,4 +53,4 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | L. Fernández |1-1|3,79-9,04|
 | Carolina Colina  |1,00-2,30|2,42-9,08|
 | Daniel Setó      |1,00-1,50|3,30-10,14|
-|                  |      |            |
+| Alfredo Asensio  |1,00-1,10|3,00-3,40 |
