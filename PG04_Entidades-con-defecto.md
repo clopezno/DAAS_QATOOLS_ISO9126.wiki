@@ -80,7 +80,7 @@ C6: Otras consultas aplicadas para la detección.
 | Message Chains | Método | comparaValores | Líneas 441-478: https://github.com/rlp0019/Activiti-Api/blob/master/src/lector/FachadaMetricasGitHub.java | - | inCode y PMD |
 | Message Chains | Método | comparar | Líneas 386-430: https://github.com/rlp0019/Activiti-Api/blob/master/src/lector/FachadaMetricasGitHub.java | - | inCode y PMD |
 | Message Chains | Método | generarArchivo | Líneas 567-574: https://github.com/rlp0019/Activiti-Api/blob/master/src/lector/FachadaMetricasGitHub.java | - | inCode |
-|            |           |             |          |                         |                         |
+| Feature Envy | Método | translateSingleFrame(ByteBuffer buffer) | Líneas 517-574: https://github.com/TooTallNate/Java-WebSocket/blob/master/src/main/java/org/java_websocket/drafts/Draft_6455.java | CBO: 33 (Máximo = 10); LCOM: 3 (Máximo = 1) | inCode y SourceMeter |
 |            |           |             |          |                         |                         |
 |            |           |             |          |                         |                         |
 
