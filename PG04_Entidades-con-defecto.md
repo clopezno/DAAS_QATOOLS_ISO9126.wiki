@@ -25,7 +25,6 @@ C6: Otras consultas aplicadas para la detección.
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
 |Long Method |Método     |GetStringFromWeatherCondition()| Líneas 194 - 436  https://github.com/davidmigloz/go-bees/blob/master/app/src/main/java/com/davidmiguel/gobees/utils/WeatherUtils.java       | CLOC = 9 (máximo) NLOC = 212 (Máximo) VG alto | PMD y SourceMeter |
-|Long Method |Método     |encodeBytesToBytes(byte[] source, int off, int len, int options)             |Líneas 648-770 https://github.com/TooTallNate/Java-WebSocket/blob/master/src/main/java/org/java_websocket/util/Base64.java          | VG = 25 (Máximo=10) NLOC = 123  (Máximo = 100)  |PMD y SourceMeter                         |
 |            |           |             |          |                         |                         |
 
 **Defectos dentro de clases- Complejidad innecesaria**
@@ -109,6 +108,7 @@ C6: Otras consultas aplicadas para la detección.
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
 | Long Method | Método | FachadaMetricasGitHub | Líneas 87 a 239: https://github.com/rlp0019/Activiti-Api/blob/master/src/lector/FachadaMetricasGitHub.java | TLLOC = 151 > 104 (máx) | PMD y SourceMeter |
 |    Feature Envy        |    Método       |  generateHive           |      207-227 https://github.com/davidmigloz/go-bees/tree/master/app/src/main/java/com/davidmiguel/gobees/data/source/local    |          -               |        inCode                 |
-|    Feature Envy        |    Método       |  parseCurrentWeatherJson          |      74-169 https://github.com/davidmigloz/go-bees/blob/master/app/src/main/java/com/davidmiguel/gobees/data/source/network/OpenWeatherMapUtils.java    |          -               |        inCode                 |
+|    Feature Envy        |    Método       |  parseCurrentWeatherJson          |      74-169 https://github.com/davidmigloz/go-bees/blob/master/app/src/main/java/com/davidmiguel/gobees/data/source/network/OpenWeatherMapUtils.java    |          -               |        inCode                 |                      
+|Long Method |Método     |encodeBytesToBytes(byte[] source, int off, int len, int options)             |Líneas 648-770 https://github.com/TooTallNate/Java-WebSocket/blob/master/src/main/java/org/java_websocket/util/Base64.java          | VG = 25 (Máximo=10) NLOC = 123  (Máximo = 100)  |PMD y SourceMeter   
 |            |           |             |          |                         |                         |
 |            |           |             |          |                         |                         |
