@@ -42,7 +42,7 @@ C6: Otras consultas aplicadas para la detección.
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
 | Switch Statement | Clase | WeatherUtils | Toda la clase  https://github.com/davidmigloz/go-bees/blob/master/app/src/main/java/com/davidmiguel/gobees/utils/WeatherUtils.java | VG, NLOC=437(clase de mayor tamaño del proyecto) | PMD y SourceMeter |
-|            |           |             |          |                         |                         |
+| Switch Density | Clase          | doHandshake             | Líneas 282-397 https://github.com/TooTallNate/Java-WebSocket/blob/master/src/main/java/org/java_websocket/SSLSocketChannel.java          | V(G)=27 (Máximo 10)                        | PMD y SourceMeter                        |
 |            |           |             |          |                         |                         |
 |            |           |             |          |                         |                         |
 
