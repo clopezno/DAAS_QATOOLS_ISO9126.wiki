@@ -25,8 +25,7 @@ C6: Otras consultas aplicadas para la detección.
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
 |Long Method |Método     |GetStringFromWeatherCondition()| Líneas 194 - 436  https://github.com/davidmigloz/go-bees/blob/master/app/src/main/java/com/davidmiguel/gobees/utils/WeatherUtils.java       | CLOC = 9 (máximo) NLOC = 212 (Máximo) VG alto | PMD y SourceMeter |
-
-|            |           |             |          |                         |                         |
+|Long Method |Método     |encodeBytesToBytes(byte[] source, int off, int len, int options)             |Líneas 648-770 https://github.com/TooTallNate/Java-WebSocket/blob/master/src/main/java/org/java_websocket/util/Base64.java          | VG = 25 (Máximo=10) NLOC = 123  (Máximo = 100)  |PMD y SourceMeter                         |
 |            |           |             |          |                         |                         |
 
 **Defectos dentro de clases- Complejidad innecesaria**
