@@ -47,6 +47,9 @@ C6: Otras consultas aplicadas para la detección.
 
 
 **Defectos dentro de clases -  Lógica condicional**
+
+|     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
+|------------|-----------|-------------|----------|-------------------------|-------------------------|
 | Switch Density | Clase          | doHandshake             | Líneas 282-397 https://github.com/TooTallNate/Java-WebSocket/blob/master/src/main/java/org/java_websocket/SSLSocketChannel.java          | V(G)=27 (Máximo 10)                        | PMD y SourceMeter                        |
 |            |           |             |          |                         |                         |
 |            |           |             |          |                         |                         |
