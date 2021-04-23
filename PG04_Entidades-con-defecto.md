@@ -33,7 +33,7 @@ C6: Otras consultas aplicadas para la detección.
 |     C1     |     C2    |     C3      |    C4    |          C5             |         C6              |
 |------------|-----------|-------------|----------|-------------------------|-------------------------|
 | God Class | Clase | FachadaMetricasGitHub | Toda la clase: https://github.com/rlp0019/Activiti-Api/blob/master/src/lector/FachadaMetricasGitHub.java | WMC=47; ATFD=8; TCC=22,72% | inCode y PMD |
-|            |           |             |          |                         |                         |
+| God Class | Clase | Draft_6455 | Toda la clase: https://github.com/TooTallNate/Java-WebSocket/blob/master/src/main/java/org/java_websocket/drafts/Draft_6455.java | WMC = 189; ATFD = 168; TCC = 13,913% | inCode y PMD |
 |            |           |             |          |                         |                         |
 |            |           |             |          |                         |                         |
 
